@@ -9,7 +9,7 @@
 - **AdMob:** `public/app-ads.txt` memuat publisher `pub-2838098757607858`.
 - **Aset:** screenshot/logo asli dari `Design/images/`, disalin untuk publikasi ke `public/assets/`.
 - **Responsivitas:** audit mobile `360px` hingga desktop `1440px`.
-- **Deploy:** GitHub `HajiMaste146/chara-ai-website` dan Vercel, sesuai informasi proyek yang diberikan.
+- **Deploy:** GitHub `supportcharaai-collab/chara-ai-website` dan Vercel, sesuai informasi proyek yang diberikan.
 - **Visual:** Minimalist Premium Black & Gold; copy menekankan local-first dan BYOK.
 
 ## Indeks status
