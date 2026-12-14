@@ -1,0 +1,12 @@
+﻿[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.privateai.private_ai",
+      "sha256_cert_fingerprints": [
+        "E5:DC:94:47:C6:31:0D:2A:5D:04:60:3B:FF:51:DF:84:01:A2:8C:C8:77:30:5F:3B:41:10:FE:20:00:21:53:50"
+      ]
+    }
+  }
+]
