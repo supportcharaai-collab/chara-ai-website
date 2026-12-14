@@ -5,3 +5,6 @@ Design/_extracted/
 .DS_Store
 npm-debug.log*
 src/styles/generated.css
+.vercel
+.env.local
+.vercel
