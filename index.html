@@ -4,31 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0B0B0D">
-    <meta name="description" content="Masuk dengan Google atau Mode Tamu. Buat karakter Private lokal atau terbitkan karakter Public; chat, Memory, Persona, dan API Key BYOK tetap lokal.">
+    <meta name="description" content="Deskripsi Chara AI: masuk dengan akun Google, coba 20 balasan AI awal, buat karakter dan Persona, lalu pilih layanan AI. Informasi produk, privasi, dan kontak resmi." data-i18n-content="home_meta_description">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://chara-ai-website.vercel.app/">
     <meta property="og:site_name" content="Chara AI">
-    <meta property="og:title" content="Chara AI — Teman Cerita dan Asisten AI di Android">
-    <meta property="og:description" content="Buat karakter sendiri, lanjutkan cerita dengan ingatan otomatis, atau minta bantuan asisten GPT. Data tersimpan langsung di HP-mu.">
+    <meta property="og:title" content="Chara AI" data-i18n-content="page_title">
+    <meta property="og:description" content="Deskripsi Chara AI: masuk dengan akun Google, coba 20 balasan AI awal, buat karakter dan Persona, lalu pilih layanan AI. Informasi produk, privasi, dan kontak resmi." data-i18n-content="home_meta_description">
     <meta property="og:image" content="./assets/og-card.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Chara AI — cerita karakter dan asisten AI untuk Android">
+    <meta property="og:image:alt" content="Chara AI: cerita karakter dan asisten AI untuk Android" data-i18n-content="og_image_alt">
     <meta property="og:locale" content="id_ID">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Chara AI — Teman Cerita dan Asisten AI di Android">
-    <meta name="twitter:description" content="Buat karakter sendiri, lanjutkan cerita dengan ingatan otomatis, atau minta bantuan asisten GPT. Data tersimpan langsung di HP-mu.">
+    <meta name="twitter:title" content="Chara AI" data-i18n-content="page_title">
+    <meta name="twitter:description" content="Deskripsi Chara AI: masuk dengan akun Google, coba 20 balasan AI awal, buat karakter dan Persona, lalu pilih layanan AI. Informasi produk, privasi, dan kontak resmi." data-i18n-content="home_meta_description">
     <meta name="twitter:image" content="./assets/og-card.png">
     <link rel="icon" type="image/png" href="./assets/logo-chara-ai.png">
     <link rel="apple-touch-icon" href="./assets/logo-chara-ai.png">
+    <link rel="canonical" href="https://chara-ai-website.vercel.app/">
     <link rel="manifest" href="./site.webmanifest">
     <script type="module" src="./src/scripts/main.js"></script>
-    <title>Chara AI — Teman Cerita dan Asisten AI di Android</title>
+    <title>Chara AI - Teman Cerita dan Asisten AI di Android</title>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "Chara AI",
         "operatingSystem": "Android",
+        "url": "https://chara-ai-website.vercel.app/",
+        "@id": "https://chara-ai-website.vercel.app/#app",
         "applicationCategory": "EntertainmentApplication",
         "description": "Aplikasi Android untuk membuat karakter, bermain cerita, dan menggunakan asisten AI. Data cerita disimpan langsung di perangkat.",
         "featureList": [
@@ -45,14 +49,14 @@
             "name": "Saldo awal Koin",
             "price": "0",
             "priceCurrency": "IDR",
-            "description": "Guest mendapat 5 Koin terikat perangkat; penautan Google pertama memberi bonus +15 satu kali. Satu balasan AI sukses memakai 1 Koin."
+            "description": "Pengguna baru mendapat 20 balasan awal gratis untuk AI bawaan. Setiap balasan AI yang berhasil menggunakan 1 Koin."
           },
           {
             "@type": "Offer",
             "name": "Paket Pro 14 hari",
             "price": "15000",
             "priceCurrency": "IDR",
-            "description": "Pesan AI tanpa batas selama 14 hari; pembelian diproses melalui Google Play."
+            "description": "Paket Pro membuka fitur Pro selama 14 hari. Setiap balasan AI tetap menggunakan 1 Koin. Pembelian diproses melalui Google Play."
           }
         ]
       }
@@ -103,7 +107,7 @@
           <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 lg:gap-gutter-xl items-center">
             <div class="order-last lg:order-first lg:col-span-6 flex flex-col items-center text-center lg:items-start lg:text-left gap-4 lg:gap-gutter-lg relative z-10">
               <h1 class="font-display text-[1.45rem] leading-[1.2] sm:text-3xl lg:text-[3.25rem] lg:leading-[1.1] text-on-surface text-balance" data-i18n="hero_title">Temukan teman cerita. Ciptakan dunia versimu.</h1>
-              <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-lg text-on-surface-muted max-w-prose text-pretty" data-i18n="hero_subtitle">Buat karakter sesukamu, mainkan cerita pilihanmu, atau minta bantuan asisten GPT. Cerita dan ingatan karaktermu tersimpan di HP, dan kamu bebas memilih layanan AI yang ingin digunakan.</p>
+              <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-lg text-on-surface-muted max-w-prose text-pretty" data-i18n="hero_subtitle">Buat karakter, mainkan cerita, atau gunakan Asisten GPT. Masuk dengan akun Google dan pilih layanan AI yang ingin kamu gunakan.</p>
               <div class="hero-download-actions flex flex-col sm:flex-row items-stretch sm:items-center gap-3 mt-2 lg:mt-0">
                 <a href="#download-status" data-app-link="play" class="button-primary button-primary-large">
                   <span class="material-symbols-outlined" aria-hidden="true">shop</span>
@@ -114,7 +118,7 @@
                   <span data-i18n="cta_apk">Unduh APK</span>
                 </a>
               </div>
-              <p id="download-status" class="download-status text-body-sm text-on-surface-muted" role="status" aria-live="polite" hidden data-i18n="download_links_soon">Tautan unduhan APK dan Google Play Store akan segera tersedia.</p>
+              <p id="download-status" class="download-status text-body-sm text-on-surface-muted" role="status" aria-live="polite" hidden data-i18n="download_links_soon">Tautan unduhan APK dan Google Play Store akan tersedia di sini setelah siap.</p>
               <div class="flex flex-wrap justify-center lg:justify-start gap-2 mt-2 lg:mt-0" aria-label="Keunggulan Chara AI" data-i18n-aria="trust_label">
                 <span class="trust-chip"><span class="material-symbols-outlined" aria-hidden="true">smartphone</span><span data-i18n="trust_private">Data di HP-mu</span></span>
                 <span class="trust-chip"><span class="material-symbols-outlined" aria-hidden="true">neurology</span><span data-i18n="trust_memory">Ingatan karakter</span></span>
@@ -147,27 +151,27 @@
               <article class="feature-card">
                 <div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">theater_comedy</span></div>
                 <h3 class="feature-title" data-i18n="feature_roleplay_title">Chat, Roleplay &amp; Asisten AI</h3>
-                <p class="feature-copy" data-i18n="feature_roleplay_desc">Ngobrol dan bermain cerita dengan karakter buatanmu sendiri. Atur kepribadian, aturan, dan pesan pembukanya, lalu buat Persona agar AI memahami peranmu dalam setiap cerita. Kamu juga bisa memakai asisten AI untuk berbagai kebutuhan.</p>
+                <p class="feature-copy" data-i18n="feature_roleplay_desc">Buat karakter dengan nama, foto, pesan pembuka, ingatan, dan aturan bicara. Buat Persona agar AI memahami peranmu di setiap obrolan.</p>
               </article>
               <article class="feature-card">
                 <div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">auto_awesome</span></div>
                 <h3 class="feature-title" data-i18n="feature_assistant_title">Asisten GPT &amp; Karakter yang Bisa Dikelola</h3>
-                <p class="feature-copy" data-i18n="feature_assistant_desc">Pakai mode Curhat, Rancang Karakter, atau Draf Persona untuk memulai. Simpan karakter dan Persona milikmu, lalu gandakan karakter untuk membuat versi baru.</p>
+                <p class="feature-copy" data-i18n="feature_assistant_desc">Gunakan Asisten GPT untuk mengobrol, mencari ide karakter, atau menyusun Persona. Buat profil kreator, ikuti kreator lain, dan bagikan tautan profilmu.</p>
               </article>
               <article class="feature-card">
                 <div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">neurology</span></div>
                 <h3 class="feature-title" data-i18n="feature_memory_title">Ingatan Otomatis yang Bisa Kamu Atur</h3>
-                <p class="feature-copy" data-i18n="feature_memory_desc">Karakter mengingat hal penting dari obrolan sebelumnya agar cerita terasa berkesinambungan. Atur ingatan di menu Memori dan kunci fakta penting supaya tidak terhapus atau tergantikan.</p>
+                <p class="feature-copy" data-i18n="feature_memory_desc">Karakter dapat mengingat hal penting dari obrolan sebelumnya. Atur ingatan dan kunci fakta penting agar tidak terhapus atau tergantikan.</p>
               </article>
               <article class="feature-card">
                 <div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">tune</span></div>
                 <h3 class="feature-title" data-i18n="feature_provider_title">Pilih Layanan AI yang Kamu Suka</h3>
-                <p class="feature-copy" data-i18n="feature_provider_desc">Pilih Google Gemini, OpenRouter, Groq, atau penyedia AI lain yang tersedia. Google Gemini menyediakan pilihan penggunaan gratis; kuota dan biaya mengikuti masing-masing penyedia.</p>
+                <p class="feature-copy" data-i18n="feature_provider_desc">Pilih AI bawaan atau hubungkan kunci pribadi dari Gemini, Groq, OpenRouter, OpenAI, Claude, DeepSeek, dan penyedia lain yang tersedia. Batas dan biaya mengikuti penyedia yang dipilih.</p>
               </article>
               <article class="feature-card">
                 <div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">phonelink_lock</span></div>
-                <h3 class="feature-title" data-i18n="feature_privacy_title">Privat di HP, Mudah Dipindahkan</h3>
-                <p class="feature-copy" data-i18n="feature_privacy_desc">Riwayat obrolan dan ingatan karakter tersimpan di HP-mu, bukan di server Chara AI. API Key juga tersimpan di perangkat dan tidak dimasukkan ke berkas cadangan. Ekspor atau pulihkan data saat berganti HP.</p>
+                <h3 class="feature-title" data-i18n="feature_privacy_title">Data pribadi di ponselmu</h3>
+                <p class="feature-copy" data-i18n="feature_privacy_desc">Karakter pribadi, obrolan, Persona, dan kunci API pribadi tersimpan di ponsel. Karakter publik yang kamu bagikan dapat dilihat melalui layanan Chara AI.</p>
               </article>
               <article class="feature-card">
                 <div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">dark_mode</span></div>
@@ -190,8 +194,8 @@
           <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-6 sm:gap-10">
             <div class="max-w-3xl flex flex-col gap-gutter-sm">
               <p class="eyebrow" data-i18n="api_guide_eyebrow">Mulai ngobrol dalam beberapa langkah</p>
-              <h2 class="section-heading" data-i18n="api_guide_heading">Cara mendapatkan API Key, bahkan untuk pemula</h2>
-              <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-lg text-on-surface-muted" data-i18n="api_guide_intro">API Key menghubungkan Chara AI ke layanan AI yang kamu pilih. Google AI Studio menyediakan pilihan penggunaan Google Gemini secara gratis.</p>
+              <h2 class="section-heading" data-i18n="api_guide_heading">Cara menghubungkan layanan AI pilihanmu</h2>
+              <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-lg text-on-surface-muted" data-i18n="api_guide_intro">Kunci API adalah kode pribadi untuk menghubungkan Chara AI ke layanan AI yang kamu pilih. Buat kode ini di layanan tersebut dan jaga kerahasiaannya.</p>
             </div>
             <ol class="api-guide-grid">
               <li class="api-guide-card">
@@ -201,13 +205,13 @@
               </li>
               <li class="api-guide-card">
                 <span class="api-guide-number" aria-hidden="true">2</span>
-                <h3 class="feature-title" data-i18n="api_step2_title">Buat dan salin API Key</h3>
-                <p class="feature-copy" data-i18n="api_step2_desc">Di Google AI Studio, buat API Key gratis hanya dalam beberapa klik. Salin kode yang muncul dan jaga kerahasiaannya.</p>
+                <h3 class="feature-title" data-i18n="api_step2_title">Buat dan salin kunci pribadi</h3>
+                <p class="feature-copy" data-i18n="api_step2_desc">Ikuti petunjuk layanan AI untuk membuat kunci. Beberapa layanan menyediakan pilihan gratis, sementara batas dan biaya mengikuti aturan masing-masing.</p>
               </li>
               <li class="api-guide-card">
                 <span class="api-guide-number" aria-hidden="true">3</span>
                 <h3 class="feature-title" data-i18n="api_step3_title">Tempel di Chara AI dan mulai</h3>
-                <p class="feature-copy" data-i18n="api_step3_desc">Buka Pengaturan Provider di Chara AI, tempel API Key-mu, lalu mulai mengobrol. Kuota atau biaya layanan AI mengikuti penyedia yang kamu pilih.</p>
+                <p class="feature-copy" data-i18n="api_step3_desc">Buka Pengaturan AI di Chara AI dan masukkan kuncimu. Chara AI tidak mengenakan biaya penyedia; batas atau biaya layanan mengikuti pilihanmu.</p>
               </li>
             </ol>
           </div>
@@ -217,30 +221,30 @@
           <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 top-0 h-96 bg-gradient-radial from-gold-mid/10 to-transparent"></div>
           <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-6 sm:gap-10 lg:gap-12 relative">
             <div class="max-w-3xl flex flex-col gap-gutter-sm">
-              <p class="eyebrow" data-i18n="coins_eyebrow">Pilihan yang transparan</p>
-              <h2 class="section-heading" data-i18n="coins_heading">Mulai gratis. Pilih cara lanjutmu.</h2>
-              <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-lg text-on-surface-muted" data-i18n="coins_intro">Koin dan Pro mengatur akses fitur di aplikasi. Keduanya terpisah dari kuota API Key pribadi yang bisa kamu gunakan secara gratis lewat Google Gemini, sesuai ketentuan penyedianya.</p>
+              <p class="eyebrow" data-i18n="coins_eyebrow">Pilihan yang jelas dan fleksibel</p>
+              <h2 class="section-heading" data-i18n="coins_heading">Coba gratis. Lanjut sesuai pilihanmu.</h2>
+              <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-lg text-on-surface-muted" data-i18n="coins_intro">Pengguna baru mendapat 20 balasan awal gratis untuk mencoba AI bawaan. Setiap balasan AI yang berhasil menggunakan 1 Koin, termasuk saat memakai kunci API pribadi.</p>
             </div>
             <div id="coins-carousel" class="mobile-card-carousel md:grid md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch" data-carousel>
               <article class="economy-card">
                 <div class="economy-icon"><span class="material-symbols-outlined" aria-hidden="true">redeem</span></div>
                 <p class="economy-label" data-i18n="coins_starter_label">Bonus pengguna baru</p>
-                <h3 class="economy-title" data-i18n="coins_starter_title">20 Koin Gratis</h3>
-                <p class="economy-copy" data-i18n="coins_starter_desc">Langsung dapat 20 Koin saat mulai. Satu pesan AI memakai 1 Koin, dan Koin baru terpakai setelah balasan AI berhasil kamu terima.</p>
+                <h3 class="economy-title" data-i18n="coins_starter_title">20 Balasan Gratis Awal</h3>
+                <p class="economy-copy" data-i18n="coins_starter_desc">Coba AI bawaan dengan 20 balasan awal gratis. Setiap balasan AI yang berhasil memakai 1 Koin. Koin dapat ditambah dengan menonton video iklan opsional.</p>
               </article>
               <article class="economy-card">
                 <div class="economy-icon"><span class="material-symbols-outlined" aria-hidden="true">smart_display</span></div>
                 <p class="economy-label" data-i18n="coins_reward_label">Pilihan kapan saja</p>
                 <h3 class="economy-title" data-i18n="coins_reward_title">Koin Gratis (+10 Koin)</h3>
-                <p class="economy-copy" data-i18n="coins_reward_desc">Dapatkan tambahan 10 Koin kapan saja dengan menonton video iklan singkat secara opsional.</p>
+                <p class="economy-copy" data-i18n="coins_reward_desc">Tonton video iklan pilihanmu sampai selesai untuk mendapat 10 Koin.</p>
               </article>
               <article class="economy-card economy-card-pro">
                 <div class="economy-icon"><span class="material-symbols-outlined" aria-hidden="true">workspace_premium</span></div>
-                <p class="economy-label" data-i18n="coins_pro_label">Akses premium</p>
+                <p class="economy-label" data-i18n="coins_pro_label">Akses fitur tambahan</p>
                 <h3 class="economy-title" data-i18n="coins_pro_title">Paket Pro</h3>
                 <p class="economy-price text-2xl sm:text-3xl" data-i18n="coins_pro_price">Rp15.000 / 2 Minggu</p>
-                <p class="economy-unlimited"><span aria-hidden="true">∞</span> <span data-i18n="coins_pro_unlimited">Pesan AI tanpa batas selama 14 hari</span></p>
-                <p class="economy-copy" data-i18n="coins_pro_desc">Nikmati Koin tanpa batas selama 14 hari. Pembelian diproses melalui Google Play.</p>
+                <p class="economy-unlimited"><span aria-hidden="true">★</span> <span data-i18n="coins_pro_unlimited">Fitur Pro selama 14 hari</span></p>
+                <p class="economy-copy" data-i18n="coins_pro_desc">Pro Membership membuka fitur Pro selama 14 hari. Setiap balasan AI tetap menggunakan 1 Koin.</p>
               </article>
             </div>
             <div class="carousel-dots md:hidden" data-carousel-dots="coins-carousel" role="group" aria-label="Posisi kartu koin" data-i18n-aria="carousel_coins_label">
@@ -248,7 +252,7 @@
               <button type="button" class="carousel-dot" data-slide="1" aria-label="Kartu 2 dari 3"></button>
               <button type="button" class="carousel-dot" data-slide="2" aria-label="Kartu 3 dari 3"></button>
             </div>
-            <p class="economy-note"><span class="material-symbols-outlined" aria-hidden="true">info</span><span data-i18n="coins_note">Koin dan Paket Pro hanya mengatur akses fitur Chara AI. Keduanya terpisah dari kuota API Key pribadimu; Google Gemini menyediakan pilihan penggunaan gratis, sementara batas dan biaya mengikuti penyedia AI.</span></p>
+            <p class="economy-note"><span class="material-symbols-outlined" aria-hidden="true">info</span><span data-i18n="coins_note">Setiap balasan AI yang berhasil menggunakan 1 Koin, baik dengan AI bawaan maupun kunci API pribadi. Video iklan opsional memberi 10 Koin; Pro Membership membuka fitur Pro selama 14 hari dan tidak menghapus biaya Koin per balasan. Biaya layanan AI pilihanmu mengikuti penyedia tersebut.</span></p>
           </div>
         </section>
 
@@ -257,40 +261,40 @@
             <div class="flex flex-col gap-gutter-sm text-center items-center">
               <p class="eyebrow" data-i18n="faq_eyebrow">Jawaban yang kamu cari</p>
               <h2 class="section-heading" data-i18n="faq_heading">Pertanyaan yang sering diajukan</h2>
-              <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-md text-on-surface-muted max-w-xl" data-i18n="faq_intro">Jawaban singkat tentang karakter, privasi, API Key, ingatan, dan pilihan akses di Chara AI.</p>
+              <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-md text-on-surface-muted max-w-xl" data-i18n="faq_intro">Jawaban singkat tentang karakter, privasi, layanan AI, ingatan, dan Koin.</p>
             </div>
             <div class="flex flex-col gap-2 sm:gap-3" data-faq-list>
               <details class="faq-item" open>
-                <summary class="faq-summary" aria-expanded="true"><span data-i18n="faq_q1">Apa itu Chara AI?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
-                <div class="faq-answer"><p data-i18n="faq_a1">Kamu bisa membuat karakter dengan kepribadian, aturan, dan pesan pembuka sendiri; mengatur Persona; bermain cerita; atau memakai asisten GPT untuk curhat, merancang karakter, dan membuat draf Persona.</p></div>
+                <summary class="faq-summary" aria-expanded="true"><span data-i18n="faq_q1">Bagaimana cara mulai menggunakan Chara AI?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
+                <div class="faq-answer"><p data-i18n="faq_a1">Masuk menggunakan akun Google. Buat karakter pribadi dengan foto, pesan pembuka, ingatan, dan aturan bicara. Buat Persona, mulai obrolan, jelajahi karakter publik, ikuti kreator, bagikan profil, atau gunakan Asisten GPT.</p></div>
               </details>
               <details class="faq-item">
-                <summary class="faq-summary" aria-expanded="false"><span data-i18n="faq_q2">Apakah riwayat chat dan karakter saya disimpan di server developer?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
-                <div class="faq-answer"><p data-i18n="faq_a2">Tidak. Riwayat obrolan, karakter, ingatan, dan API Key tersimpan langsung di HP-mu, bukan di server penyimpanan Chara AI. Saat mengirim pesan, isi yang dibutuhkan untuk membalas dikirim ke layanan AI pilihanmu.</p></div>
+                <summary class="faq-summary" aria-expanded="false"><span data-i18n="faq_q2">Data apa yang tersimpan di ponsel dan di cloud?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
+                <div class="faq-answer"><p data-i18n="faq_a2">Karakter pribadi, riwayat obrolan, Persona, dan kunci API pribadi tersimpan di ponsel. Informasi akun, saldo Koin, status Pro, profil kreator, serta karakter dan gambar yang kamu bagikan sebagai publik tersimpan di layanan cloud Chara AI. Pesan yang diperlukan untuk menjawab dikirim ke layanan AI pilihanmu.</p></div>
               </details>
               <details class="faq-item">
-                <summary class="faq-summary" aria-expanded="false"><span data-i18n="faq_q3">Bagaimana cara mendapatkan API Key gratis?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
-                <div class="faq-answer"><p data-i18n="faq_a3">Buka Google AI Studio dengan akun Google-mu, buat API Key, lalu salin. Di Chara AI, buka Pengaturan Provider dan tempel kode tersebut. Google Gemini menyediakan pilihan penggunaan gratis; periksa ketentuan terbaru dari layanan yang kamu pilih.</p></div>
+                <summary class="faq-summary" aria-expanded="false"><span data-i18n="faq_q3">Bagaimana cara menghubungkan layanan AI?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
+                <div class="faq-answer"><p data-i18n="faq_a3">Buat kunci API melalui layanan AI yang kamu pilih, lalu masukkan di Pengaturan AI Chara AI. Kunci tersebut tersimpan di ponsel. Batas dan biaya mengikuti ketentuan penyedia.</p></div>
               </details>
               <details class="faq-item">
                 <summary class="faq-summary" aria-expanded="false"><span data-i18n="faq_q4">Apa yang bisa dibantu Asisten GPT?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
-                <div class="faq-answer"><p data-i18n="faq_a4">Pilih mode Curhat untuk bercerita, Rancang Karakter untuk mencari ide karakter, atau Draf Persona untuk menyusun profil dirimu. Kamu juga bisa memakai asisten untuk obrolan umum.</p></div>
+                <div class="faq-answer"><p data-i18n="faq_a4">Gunakan Asisten GPT untuk mengobrol, mencari ide karakter, atau menyusun Persona. Jawaban dapat menampilkan tabel dan blok kode dengan rapi.</p></div>
               </details>
               <details class="faq-item">
                 <summary class="faq-summary" aria-expanded="false"><span data-i18n="faq_q5">Bagaimana ingatan otomatis dan kunci ingatan bekerja?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
                 <div class="faq-answer"><p data-i18n="faq_a5">Karakter dapat mengingat fakta penting dari obrolan sebelumnya. Kamu bisa mengatur isi ingatan dan mengunci hal penting agar tidak terhapus atau tergantikan.</p></div>
               </details>
               <details class="faq-item">
-                <summary class="faq-summary" aria-expanded="false"><span data-i18n="faq_q6">Apa saja manfaat Koin gratis dan Paket Pro?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
-                <div class="faq-answer"><p data-i18n="faq_a6">Pengguna baru mendapat 20 Koin gratis. Satu pesan memakai 1 Koin setelah balasan berhasil diterima. Kamu bisa menonton iklan singkat secara opsional untuk mendapat +10 Koin, atau memilih Paket Pro Rp15.000 untuk Koin tanpa batas selama 14 hari. Ini terpisah dari kuota layanan AI yang kamu pilih.</p></div>
+                <summary class="faq-summary" aria-expanded="false"><span data-i18n="faq_q6">Bagaimana aturan Koin dan Paket Pro?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
+                <div class="faq-answer"><p data-i18n="faq_a6">Pengguna baru mendapat 20 balasan awal gratis untuk AI bawaan. Setiap balasan AI yang berhasil, termasuk dengan kunci API pribadi, memakai 1 Koin. Selesaikan video iklan opsional untuk mendapat 10 Koin. Pro Membership membuka fitur Pro selama 14 hari, tetapi balasan AI tetap memakai 1 Koin.</p></div>
               </details>
               <details class="faq-item">
                 <summary class="faq-summary" aria-expanded="false"><span data-i18n="faq_q7">Bagaimana cara memindahkan data saat ganti HP?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
-                <div class="faq-answer"><p data-i18n="faq_a7">Gunakan fitur Ekspor Cadangan untuk menyimpan karakter, Persona, dan obrolan yang didukung. Pindahkan berkas cadangan dengan aman, lalu gunakan Pulihkan Cadangan di HP baru. Demi keamanan, masukkan kembali API Key secara terpisah.</p></div>
+                <div class="faq-answer"><p data-i18n="faq_a7">Gunakan fitur Ekspor Cadangan untuk memindahkan data yang didukung. Kunci API pribadi, saldo Koin, dan status Pro tidak disertakan. Simpan berkas cadangan dengan aman.</p></div>
               </details>
               <details class="faq-item">
                 <summary class="faq-summary" aria-expanded="false"><span data-i18n="faq_q8">Layanan AI apa saja yang bisa saya gunakan?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
-                <div class="faq-answer"><p data-i18n="faq_a8">Chara AI mendukung Google Gemini, OpenRouter, dan berbagai penyedia AI lain yang tersedia di pengaturan. Kamu dapat memilih layanan yang sesuai; kuota atau biaya layanan mengikuti penyedia tersebut.</p></div>
+                <div class="faq-answer"><p data-i18n="faq_a8">Kamu dapat memilih AI bawaan atau layanan seperti Gemini, Groq, OpenRouter, OpenAI, Claude, DeepSeek, dan lainnya yang tersedia di aplikasi. Batas dan biaya layanan mengikuti penyedia pilihanmu.</p></div>
               </details>
             </div>
           </div>
@@ -299,7 +303,7 @@
           <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin">
             <div class="closing-cta flex flex-col items-center gap-3 rounded-2xl border border-gold-border/30 bg-surface-container p-5 text-center sm:gap-4 sm:p-8">
               <h2 class="font-headline text-[1.2rem] font-semibold leading-snug text-on-surface sm:text-2xl" data-i18n="closing_cta_title">Siap memulai ceritamu?</h2>
-              <p class="max-w-xl font-body text-[12.5px] leading-relaxed text-on-surface-muted sm:text-sm" data-i18n="closing_cta_desc">Unduh Chara AI dan nikmati roleplay karakter dengan kontrol privasi di tanganmu.</p>
+              <p class="max-w-xl font-body text-[12.5px] leading-relaxed text-on-surface-muted sm:text-sm" data-i18n="closing_cta_desc">Unduh Chara AI untuk membuat karakter, bermain cerita, dan mencoba asisten GPT.</p>
               <a href="#download-status" data-app-link="play" class="button-primary button-primary-large closing-cta-button">
                 <span class="material-symbols-outlined" aria-hidden="true">download</span>
                 <span data-i18n="closing_cta_button">Unduh di Google Play Store</span>
@@ -317,7 +321,7 @@
                 <img src="./assets/logo-chara-ai.png" alt="Logo Chara AI" data-i18n-alt="footer_logo_alt" class="brand-logo w-9 h-9 rounded-xl object-cover border border-gold-border/40">
                 <span class="font-headline text-title-lg text-on-surface">Chara AI</span>
               </a>
-              <p class="font-body text-body-md text-on-surface-muted max-w-md" data-i18n="footer_brand">Tempat membuat karakter, menjelajahi cerita, dan menikmati bantuan AI di Android.</p>
+              <p class="font-body text-body-md text-on-surface-muted max-w-md" data-i18n="footer_brand">Tempat membuat karakter, bermain cerita, dan menikmati bantuan AI di Android.</p>
             </div>
             <div class="footer-column">
               <h2 class="footer-heading" data-i18n="footer_product">Jelajahi</h2>
@@ -335,7 +339,7 @@
           </div>
           <div class="footer-bottom">
             <p data-i18n="footer_copyright">© 2026 Chara AI. Hak cipta dilindungi.</p>
-            <p data-i18n="footer_support">Dukungan: informasi kontak resmi akan diumumkan.</p>
+            <p data-i18n="footer_support">Bantuan: support.charaai@gmail.com | Situs resmi: https://chara-ai-website.vercel.app</p>
           </div>
         </div>
       </footer>
