@@ -6,6 +6,7 @@ import { applyLanguage, STORAGE_KEY, translations } from './i18n.js';
 const languageButtons = document.querySelectorAll('#lang-id, #lang-en');
 const menuButton = document.getElementById('menu-toggle');
 const mobileMenu = document.getElementById('mobile-menu');
+const personaPicker = document.querySelector('[data-persona-select]');
 
 function updateCarouselIndicatorLabels(language) {
   const label = translations[language].carousel_slide_label;
@@ -29,6 +30,7 @@ function readSavedLanguage() {
 function changeLanguage(language) {
   const lang = applyLanguage(language);
   updateCarouselIndicatorLabels(lang);
+  updatePersonaPreviews();
   try {
     localStorage.setItem(STORAGE_KEY, lang);
   } catch {
@@ -36,6 +38,18 @@ function changeLanguage(language) {
   }
   if (menuButton) updateMenuLabel(menuButton.getAttribute('aria-expanded') === 'true');
 }
+
+function updatePersonaPreviews() {
+  if (!personaPicker) return;
+  const language = document.documentElement.lang === 'en' ? 'en' : 'id';
+  document.querySelectorAll('[data-persona-response]').forEach((response) => {
+    const key = `persona_${personaPicker.value}_${response.dataset.personaResponse}`;
+    const translatedResponse = translations[language][key];
+    if (translatedResponse) response.textContent = translatedResponse;
+  });
+}
+
+personaPicker?.addEventListener('change', updatePersonaPreviews);
 
 function updateMenuLabel(isOpen) {
   if (!menuButton) return;

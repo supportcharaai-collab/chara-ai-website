@@ -118,7 +118,14 @@
                   <span data-i18n="cta_apkpure">Unduh di APKPure</span>
                 </a>
               </div>
-              <p class="text-body-sm text-on-surface-muted" data-i18n="store_release_note">Versi v1.0.2 tersedia resmi di Uptodown dan APKPure.</p>
+              <aside class="release-note" aria-labelledby="release-note-title">
+                <h2 id="release-note-title" class="release-note-title" data-i18n="release_note_title">Catatan Rilis v1.0.2</h2>
+                <ul class="release-note-list">
+                  <li data-i18n="release_note_rewards">Perbaikan klaim +10 Koin dari iklan rewarded.</li>
+                  <li data-i18n="release_note_store">Layar pembaruan menuju toko resmi.</li>
+                  <li data-i18n="release_note_memory">Optimasi memori karakter.</li>
+                </ul>
+              </aside>
               <div class="flex flex-wrap justify-center lg:justify-start gap-2 mt-2 lg:mt-0" aria-label="Keunggulan Chara AI" data-i18n-aria="trust_label">
                 <span class="trust-chip"><span class="material-symbols-outlined" aria-hidden="true">smartphone</span><span data-i18n="trust_private">Data di HP-mu</span></span>
                 <span class="trust-chip"><span class="material-symbols-outlined" aria-hidden="true">neurology</span><span data-i18n="trust_memory">Ingatan karakter</span></span>
@@ -190,6 +197,50 @@
           </div>
         </section>
 
+        <section id="character-showcase" class="py-10 sm:py-16 lg:py-24 border-t border-gold-border/15 scroll-mt-24">
+          <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-6 sm:gap-10">
+            <div class="max-w-3xl flex flex-col gap-gutter-sm">
+              <p class="eyebrow" data-i18n="showcase_eyebrow">Cuplikan cerita</p>
+              <h2 class="section-heading" data-i18n="showcase_heading">Etalase Karakter &amp; Pratinjau Persona Interaktif</h2>
+              <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-lg text-on-surface-muted" data-i18n="showcase_intro">Pilih Persona untuk melihat bagaimana satu karakter dapat merespons dengan nuansa berbeda.</p>
+            </div>
+            <div class="persona-picker">
+              <label for="persona-select" class="persona-picker-label" data-i18n="persona_picker_label">Coba Persona</label>
+              <select id="persona-select" class="persona-select" data-persona-select aria-label="Pilih Persona untuk pratinjau" data-i18n-aria="persona_picker_label">
+                <option value="traveler" data-i18n="persona_traveler">Petualang</option>
+                <option value="friend" data-i18n="persona_friend">Sahabat</option>
+                <option value="rival" data-i18n="persona_rival">Rival</option>
+              </select>
+            </div>
+            <div class="character-showcase-grid">
+              <article class="showcase-card">
+                <div class="showcase-card-heading"><span class="showcase-icon material-symbols-outlined" aria-hidden="true">castle</span><div><p class="showcase-genre" data-i18n="showcase_fantasy_genre">Fantasi</p><h3 class="feature-title" data-i18n="showcase_luna_name">Luna, Penjaga Hutan</h3></div></div>
+                <p class="feature-copy" data-i18n="showcase_luna_intro">"Jejak kaki ini muncul setelah hujan. Kau yakin ingin mengikutiku ke dalam hutan?"</p>
+                <p class="showcase-response-label" data-i18n="showcase_sample_response">Contoh respons</p>
+                <blockquote class="showcase-response" data-persona-response="luna" data-i18n="persona_traveler_luna">"Kalau begitu, siapkan kompasmu. Aku akan menunjukkan jalan yang tidak ada di peta."</blockquote>
+              </article>
+              <article class="showcase-card">
+                <div class="showcase-card-heading"><span class="showcase-icon material-symbols-outlined" aria-hidden="true">science</span><div><p class="showcase-genre" data-i18n="showcase_scifi_genre">Fiksi ilmiah</p><h3 class="feature-title" data-i18n="showcase_arka_name">Arka, Pilot Bintang</h3></div></div>
+                <p class="feature-copy" data-i18n="showcase_arka_intro">"Mesin sudah siap, tapi koordinat kita berubah. Kau punya rencana cadangan?"</p>
+                <p class="showcase-response-label" data-i18n="showcase_sample_response">Contoh respons</p>
+                <blockquote class="showcase-response" data-persona-response="arka" data-i18n="persona_traveler_arka">"Tentu. Pegang kendali itu dan ikuti sinyal bintang paling terang."</blockquote>
+              </article>
+              <article class="showcase-card">
+                <div class="showcase-card-heading"><span class="showcase-icon material-symbols-outlined" aria-hidden="true">music_note</span><div><p class="showcase-genre" data-i18n="showcase_slice_genre">Kehidupan sehari-hari</p><h3 class="feature-title" data-i18n="showcase_mila_name">Mila, Musisi Kafe</h3></div></div>
+                <p class="feature-copy" data-i18n="showcase_mila_intro">"Aku sedang mencoba lagu baru. Mau jadi orang pertama yang mendengarnya?"</p>
+                <p class="showcase-response-label" data-i18n="showcase_sample_response">Contoh respons</p>
+                <blockquote class="showcase-response" data-persona-response="mila" data-i18n="persona_traveler_mila">"Dengan senang hati. Mulai saja, aku akan mendengarkan sampai nada terakhir."</blockquote>
+              </article>
+              <article class="showcase-card">
+                <div class="showcase-card-heading"><span class="showcase-icon material-symbols-outlined" aria-hidden="true">sports_martial_arts</span><div><p class="showcase-genre" data-i18n="showcase_action_genre">Aksi</p><h3 class="feature-title" data-i18n="showcase_riven_name">Riven, Juara Arena</h3></div></div>
+                <p class="feature-copy" data-i18n="showcase_riven_intro">"Kau datang untuk menantang sang juara? Tunjukkan dulu apa yang bisa kau lakukan."</p>
+                <p class="showcase-response-label" data-i18n="showcase_sample_response">Contoh respons</p>
+                <blockquote class="showcase-response" data-persona-response="riven" data-i18n="persona_traveler_riven">"Aku datang untuk belajar. Tunjukkan gerakan yang membuatmu tak terkalahkan."</blockquote>
+              </article>
+            </div>
+          </div>
+        </section>
+
         <section id="api-guide" class="py-10 sm:py-16 lg:py-24 border-t border-gold-border/15 scroll-mt-24">
           <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-6 sm:gap-10">
             <div class="max-w-3xl flex flex-col gap-gutter-sm">
@@ -214,6 +265,47 @@
                 <p class="feature-copy" data-i18n="api_step3_desc">Buka Pengaturan AI di Chara AI dan masukkan kuncimu. Chara AI tidak mengenakan biaya penyedia; batas atau biaya layanan mengikuti pilihanmu.</p>
               </li>
             </ol>
+            <div class="api-provider-guides">
+              <article class="api-provider-card">
+                <div class="api-provider-card-heading"><span class="material-symbols-outlined" aria-hidden="true">school</span><h3 class="feature-title" data-i18n="api_google_title">Pemula: Google AI Studio</h3></div>
+                <ol class="api-provider-steps">
+                  <li data-i18n="api_google_step1">Buka Google AI Studio dan masuk dengan akun Google.</li>
+                  <li data-i18n="api_google_step2">Pilih "Get API key", lalu "Create API key".</li>
+                  <li data-i18n="api_google_step3">Pilih atau buat project, lalu salin kunci yang ditampilkan.</li>
+                </ol>
+                <a class="provider-link" href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener noreferrer" data-i18n="api_google_link">Buka halaman API key Google AI Studio</a>
+              </article>
+              <article class="api-provider-card">
+                <div class="api-provider-card-heading"><span class="material-symbols-outlined" aria-hidden="true">bolt</span><h3 class="feature-title" data-i18n="api_groq_title">Alternatif: Groq</h3></div>
+                <ol class="api-provider-steps">
+                  <li data-i18n="api_groq_step1">Buat akun atau masuk ke Groq Console.</li>
+                  <li data-i18n="api_groq_step2">Buka "API Keys", pilih "Create API Key", lalu beri nama.</li>
+                  <li data-i18n="api_groq_step3">Buat kunci dan salin segera; simpan secara rahasia.</li>
+                </ol>
+                <a class="provider-link" href="https://console.groq.com/keys" target="_blank" rel="noopener noreferrer" data-i18n="api_groq_link">Buka halaman API Keys Groq</a>
+              </article>
+            </div>
+            <p class="economy-note"><span class="material-symbols-outlined" aria-hidden="true">info</span><span data-i18n="api_key_notice">Kuota gratis, ketersediaan model, dan aturan penyedia dapat berubah. Kunci API tersimpan di ponsel; penyedia dapat mengenakan biaya sendiri. Jangan bagikan kunci Anda.</span></p>
+          </div>
+        </section>
+
+        <section id="ai-comparison" class="py-10 sm:py-16 lg:py-20 border-t border-gold-border/15">
+          <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-6 sm:gap-8">
+            <div class="max-w-3xl flex flex-col gap-gutter-sm">
+              <p class="eyebrow" data-i18n="comparison_eyebrow">Pilih cara yang pas</p>
+              <h2 class="section-heading" data-i18n="comparison_heading">AI Bawaan vs BYOK</h2>
+              <p class="feature-copy" data-i18n="comparison_intro">Perbandingan singkat sebelum memilih penyedia AI.</p>
+            </div>
+            <div class="comparison-table-wrap">
+              <table class="comparison-table">
+                <thead><tr><th scope="col" data-i18n="comparison_feature">Aspek</th><th scope="col" data-i18n="comparison_builtin">AI Bawaan</th><th scope="col" data-i18n="comparison_byok">BYOK (API Key pribadi)</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row" data-i18n="comparison_ease">Kemudahan pakai</th><td data-i18n="comparison_ease_builtin">Langsung mulai; tidak perlu menyiapkan kunci.</td><td data-i18n="comparison_ease_byok">Perlu membuat, memasukkan, dan menjaga API key.</td></tr>
+                  <tr><th scope="row" data-i18n="comparison_speed">Kecepatan respons</th><td data-i18n="comparison_speed_builtin">Dikelola aplikasi; dapat berubah sesuai trafik.</td><td data-i18n="comparison_speed_byok">Bergantung model, jaringan, dan layanan pilihan.</td></tr>
+                  <tr><th scope="row" data-i18n="comparison_quota">Kuota &amp; biaya</th><td data-i18n="comparison_quota_builtin">Mengikuti kuota dan aturan AI Bawaan serta saldo Koin.</td><td data-i18n="comparison_quota_byok">Kuota dan biaya ditetapkan penyedia; Koin aplikasi tetap berlaku di mode non-Pro.</td></tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </section>
 
@@ -223,36 +315,48 @@
             <div class="max-w-3xl flex flex-col gap-gutter-sm">
               <p class="eyebrow" data-i18n="coins_eyebrow">Pilihan yang jelas dan fleksibel</p>
               <h2 class="section-heading" data-i18n="coins_heading">Coba gratis. Lanjut sesuai pilihanmu.</h2>
-              <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-lg text-on-surface-muted" data-i18n="coins_intro">Dapatkan 20 balasan starter gratis, lalu setiap balasan AI memakai 1 Koin. Saran Pesan gratis (0 Koin) dan langsung masuk ke kolom ketik.</p>
+              <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-lg text-on-surface-muted" data-i18n="coins_intro">Pilih cara yang sesuai untuk melanjutkan cerita: fleksibel dengan Koin atau bebas potongan Koin dengan Pro.</p>
             </div>
-            <div id="coins-carousel" class="mobile-card-carousel md:grid md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch" data-carousel>
+            <aside class="starter-banner">
+              <span class="material-symbols-outlined" aria-hidden="true">redeem</span>
+              <div><h3 data-i18n="coins_starter_title">20 Balasan Starter Gratis</h3><p data-i18n="coins_starter_desc">Gunakan 20 balasan AI pertama tanpa biaya Koin sebelum memilih opsi lanjutan.</p></div>
+            </aside>
+            <div id="coins-carousel" class="pricing-grid">
               <article class="economy-card">
-                <div class="economy-icon"><span class="material-symbols-outlined" aria-hidden="true">redeem</span></div>
-                <p class="economy-label" data-i18n="coins_starter_label">Bonus pengguna baru</p>
-                <h3 class="economy-title" data-i18n="coins_starter_title">20 Balasan Gratis Awal</h3>
-                <p class="economy-copy" data-i18n="coins_starter_desc">20 balasan starter pertama gratis, lalu setiap balasan AI memakai 1 Koin. Saran Pesan gratis (0 Koin) dan langsung masuk ke kolom ketik.</p>
-              </article>
-              <article class="economy-card">
-                <div class="economy-icon"><span class="material-symbols-outlined" aria-hidden="true">smart_display</span></div>
-                <p class="economy-label" data-i18n="coins_reward_label">Pilihan kapan saja</p>
-                <h3 class="economy-title" data-i18n="coins_reward_title">Koin Gratis (+10 Koin)</h3>
-                <p class="economy-copy" data-i18n="coins_reward_desc">Tonton video iklan sampai selesai untuk mendapat +10 Koin.</p>
+                <div class="economy-icon"><span class="material-symbols-outlined" aria-hidden="true">tune</span></div>
+                <p class="economy-label" data-i18n="coins_free_label">Tanpa langganan</p>
+                <h3 class="economy-title" data-i18n="coins_free_title">Mode Gratis Fleksibel</h3>
+                <ul class="economy-benefits">
+                  <li data-i18n="coins_free_reply">1 Koin per balasan AI setelah bonus starter habis.</li>
+                  <li data-i18n="coins_free_ad">Koin Gratis +10 Koin per video iklan yang selesai.</li>
+                  <li data-i18n="coins_free_suggestions">Saran Pesan 0 Koin.</li>
+                  <li data-i18n="coins_free_features">Lanjutkan Balasan, Asisten GPT, dan BYOK tetap tersedia menggunakan saldo Koin.</li>
+                </ul>
               </article>
               <article class="economy-card economy-card-pro">
                 <div class="economy-icon"><span class="material-symbols-outlined" aria-hidden="true">workspace_premium</span></div>
-                <p class="economy-label" data-i18n="coins_pro_label">Akses fitur tambahan</p>
+                <p class="economy-label" data-i18n="coins_pro_label">Untuk sesi panjang</p>
                 <h3 class="economy-title" data-i18n="coins_pro_title">Paket Pro</h3>
                 <p class="economy-price text-2xl sm:text-3xl" data-i18n="coins_pro_price">Rp15.000 / 2 Minggu</p>
-                <p class="economy-unlimited"><span aria-hidden="true">★</span> <span data-i18n="coins_pro_unlimited">Fitur Pro selama 14 hari</span></p>
-                <p class="economy-copy" data-i18n="coins_pro_desc">Chat karakter tanpa batas (0 Koin), Lanjutkan Balasan, Asisten GPT, dan BYOK tanpa potongan Koin. Check-In Harian Paket Pro memberi +5 Koin per hari.</p>
+                <div class="pro-benefit-group">
+                  <h4 data-i18n="coins_pro_group_access">Akses Bebas Potongan Koin (0 Koin)</h4>
+                  <ul class="economy-benefits"><li data-i18n="coins_pro_chat">Chat karakter tanpa batas.</li><li data-i18n="coins_pro_tools">Lanjutkan Balasan, Asisten GPT, dan mode BYOK tanpa memotong Koin.</li></ul>
+                </div>
+                <div class="pro-benefit-group">
+                  <h4 data-i18n="coins_pro_group_bonus">Bonus Harian</h4>
+                  <ul class="economy-benefits"><li data-i18n="coins_pro_daily">Check-In Harian +5 Koin/hari selama masa aktif Pro.</li></ul>
+                </div>
               </article>
             </div>
-            <div class="carousel-dots md:hidden" data-carousel-dots="coins-carousel" role="group" aria-label="Posisi kartu koin" data-i18n-aria="carousel_coins_label">
-              <button type="button" class="carousel-dot is-active" data-slide="0" aria-label="Kartu 1 dari 3" aria-current="true"></button>
-              <button type="button" class="carousel-dot" data-slide="1" aria-label="Kartu 2 dari 3"></button>
-              <button type="button" class="carousel-dot" data-slide="2" aria-label="Kartu 3 dari 3"></button>
+            <div class="playstyle-section">
+              <h3 class="feature-title" data-i18n="playstyle_heading">Cocok Buat Gaya Main Seperti Apa?</h3>
+              <div class="playstyle-grid">
+                <article class="playstyle-card"><h4 data-i18n="playstyle_casual_title">Main Santai via Iklan Gratis</h4><p data-i18n="playstyle_casual_desc">Pakai bonus starter, lalu kumpulkan Koin tambahan dari video iklan saat ingin lanjut.</p></article>
+                <article class="playstyle-card"><h4 data-i18n="playstyle_long_title">Sesi Cerita Panjang via Paket Pro</h4><p data-i18n="playstyle_long_desc">Pilih Pro untuk chat tanpa batas tanpa potongan Koin dan nikmati bonus check-in harian.</p></article>
+                <article class="playstyle-card"><h4 data-i18n="playstyle_byok_title">Pengguna Kuota API Mandiri via BYOK</h4><p data-i18n="playstyle_byok_desc">Gunakan model dan kuota penyedia pilihan sendiri; biaya penyedia terpisah, sementara Koin berlaku untuk akun non-Pro.</p></article>
+              </div>
             </div>
-            <p class="economy-note"><span class="material-symbols-outlined" aria-hidden="true">info</span><span data-i18n="coins_note">20 balasan starter pertama gratis, lalu balasan AI memakai 1 Koin. Saran Pesan gratis (0 Koin), iklan video memberi +10 Koin, dan Check-In Harian Paket Pro memberi +5 Koin per hari. Biaya layanan AI pilihanmu dapat berlaku terpisah.</span></p>
+            <p class="economy-note"><span class="material-symbols-outlined" aria-hidden="true">info</span><span data-i18n="coins_note">Biaya layanan AI dari penyedia BYOK dapat berlaku terpisah dari saldo Koin aplikasi.</span></p>
           </div>
         </section>
 
@@ -282,7 +386,7 @@
               </details>
               <details class="faq-item">
                 <summary class="faq-summary" aria-expanded="false"><span data-i18n="faq_q5">Bagaimana ingatan otomatis dan kunci ingatan bekerja?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
-                <div class="faq-answer"><p data-i18n="faq_a5">Memori otomatis mencatat konteks dan detail percakapan secara terpisah untuk setiap kombinasi karakter dan Persona.</p></div>
+                <div class="faq-answer"><p data-i18n="faq_a5">Ingatan Otomatis mencatat detail penting percakapan secara otomatis untuk setiap pasangan Karakter × Persona. Kunci Ingatan membantu mengunci fakta krusial agar tetap dipertahankan dan tidak tertimpa saat kapasitas memori penuh atau memori dibersihkan.</p></div>
               </details>
               <details class="faq-item">
                 <summary class="faq-summary" aria-expanded="false"><span data-i18n="faq_q6">Bagaimana aturan Koin dan Paket Pro?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
