@@ -74,6 +74,7 @@
           <nav aria-label="Navigasi utama" data-i18n-aria="nav_primary" class="hidden md:flex items-center gap-6 lg:gap-gutter-xl">
             <a href="#features" class="nav-link" data-i18n="nav_features">Fitur</a>
             <a href="#api-guide" class="nav-link" data-i18n="nav_api_guide">Panduan API Key</a>
+            <a href="#character-showcase" class="nav-link" data-i18n="nav_characters">Karakter</a>
             <a href="#coins-pro" class="nav-link" data-i18n="nav_coins">Koin &amp; Pro</a>
             <a href="#faq" class="nav-link" data-i18n="nav_faq">FAQ</a>
             <a href="./about.html" class="nav-link" data-i18n="nav_about">Tentang</a>
@@ -94,6 +95,7 @@
         <nav id="mobile-menu" class="mobile-menu hidden md:hidden" aria-label="Navigasi seluler" data-i18n-aria="nav_mobile" inert>
           <a href="#features" class="mobile-nav-link" data-i18n="nav_features">Fitur</a>
           <a href="#api-guide" class="mobile-nav-link" data-i18n="nav_api_guide">Panduan API Key</a>
+          <a href="#character-showcase" class="mobile-nav-link" data-i18n="nav_characters">Karakter</a>
           <a href="#coins-pro" class="mobile-nav-link" data-i18n="nav_coins">Koin &amp; Pro</a>
           <a href="#faq" class="mobile-nav-link" data-i18n="nav_faq">FAQ</a>
           <a href="./about.html" class="mobile-nav-link" data-i18n="nav_about">Tentang</a>
@@ -118,6 +120,7 @@
                   <span data-i18n="cta_apkpure">Unduh di APKPure</span>
                 </a>
               </div>
+              <p class="max-w-xl text-xs leading-relaxed text-on-surface-muted" data-i18n="apk_install_note">Berkas APK resmi ditandatangani langsung oleh pengembang CharaAI—aman dipasang di Android dengan mengaktifkan izin instalasi dari browser/sumber ini.</p>
               <aside class="release-note" aria-labelledby="release-note-title">
                 <h2 id="release-note-title" class="release-note-title" data-i18n="release_note_title">Catatan Rilis v1.0.2</h2>
                 <ul class="release-note-list">
@@ -235,7 +238,7 @@
                 <div class="showcase-card-heading"><span class="showcase-icon material-symbols-outlined" aria-hidden="true">sports_martial_arts</span><div><p class="showcase-genre" data-i18n="showcase_action_genre">Aksi</p><h3 class="feature-title" data-i18n="showcase_riven_name">Riven, Juara Arena</h3></div></div>
                 <p class="feature-copy" data-i18n="showcase_riven_intro">"Kau datang untuk menantang sang juara? Tunjukkan dulu apa yang bisa kau lakukan."</p>
                 <p class="showcase-response-label" data-i18n="showcase_sample_response">Contoh respons</p>
-                <blockquote class="showcase-response" data-persona-response="riven" data-i18n="persona_traveler_riven">"Aku datang untuk belajar. Tunjukkan gerakan yang membuatmu tak terkalahkan."</blockquote>
+                <blockquote class="showcase-response" data-persona-response="riven" data-i18n="persona_traveler_riven">"Jadi kau datang untuk belajar? Baiklah, perhatikan baik-baik—aku hanya akan menunjukkan jurus ini sekali di arena."</blockquote>
               </article>
             </div>
           </div>
@@ -330,7 +333,7 @@
                   <li data-i18n="coins_free_reply">1 Koin per balasan AI setelah bonus starter habis.</li>
                   <li data-i18n="coins_free_ad">Koin Gratis +10 Koin per video iklan yang selesai.</li>
                   <li data-i18n="coins_free_suggestions">Saran Pesan 0 Koin.</li>
-                  <li data-i18n="coins_free_features">Lanjutkan Balasan, Asisten GPT, dan BYOK tetap tersedia menggunakan saldo Koin.</li>
+                  <li data-i18n="coins_free_features">Lanjutkan Balasan dan Asisten GPT masing-masing memakai 1 Koin per pemakaian; BYOK juga tersedia menggunakan saldo Koin.</li>
                 </ul>
               </article>
               <article class="economy-card economy-card-pro">
@@ -344,7 +347,7 @@
                 </div>
                 <div class="pro-benefit-group">
                   <h4 data-i18n="coins_pro_group_bonus">Bonus Harian</h4>
-                  <ul class="economy-benefits"><li data-i18n="coins_pro_daily">Check-In Harian +5 Koin/hari selama masa aktif Pro.</li></ul>
+                  <ul class="economy-benefits"><li data-i18n="coins_pro_daily">Check-In Harian +5 Koin/hari selama masa aktif Pro. Koin yang diklaim tersimpan permanen di saldo akun dan tidak hangus saat Pro berakhir.</li></ul>
                 </div>
               </article>
             </div>
@@ -407,7 +410,7 @@
           <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin">
             <div class="closing-cta flex flex-col items-center gap-3 rounded-2xl border border-gold-border/30 bg-surface-container p-5 text-center sm:gap-4 sm:p-8">
               <h2 class="font-headline text-[1.2rem] font-semibold leading-snug text-on-surface sm:text-2xl" data-i18n="closing_cta_title">Siap memulai ceritamu?</h2>
-              <p class="max-w-xl font-body text-[12.5px] leading-relaxed text-on-surface-muted sm:text-sm" data-i18n="closing_cta_desc">Unduh Chara AI untuk membuat karakter, bermain cerita, dan mencoba asisten GPT.</p>
+              <p class="max-w-xl font-body text-[12.5px] leading-relaxed text-on-surface-muted sm:text-sm" data-i18n="closing_cta_desc">Unduh Chara AI untuk membuat karakter, bermain cerita, dan mencoba Asisten GPT.</p>
               <div class="hero-download-actions flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
                 <a href="https://charaai.en.uptodown.com/android" data-app-link="uptodown" class="button-primary button-primary-large closing-cta-button">
                   <span class="material-symbols-outlined" aria-hidden="true">shop</span>
@@ -418,6 +421,7 @@
                   <span data-i18n="closing_cta_apkpure">Unduh di APKPure</span>
                 </a>
               </div>
+              <p class="max-w-xl text-xs leading-relaxed text-on-surface-muted" data-i18n="apk_install_note">Berkas APK resmi ditandatangani langsung oleh pengembang CharaAI—aman dipasang di Android dengan mengaktifkan izin instalasi dari browser/sumber ini.</p>
             </div>
           </div>
         </section>
