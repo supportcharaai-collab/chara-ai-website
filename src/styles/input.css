@@ -62,6 +62,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .comparison-table tbody th { @apply w-[20%] font-label font-semibold text-on-surface; }
   .comparison-table td { @apply text-on-surface-muted; }
   .comparison-table tbody tr:last-child th, .comparison-table tbody tr:last-child td { @apply border-b-0; }
+  .comparison-mobile-cards { @apply hidden; }
+  .comparison-mobile-card { @apply flex flex-col gap-3 rounded-2xl border border-gold-border/25 bg-surface-container p-4; }
+  .comparison-mobile-card-title { @apply font-headline text-title-md font-semibold text-gold-light; }
+  .comparison-mobile-row { @apply flex flex-col gap-1 border-t border-gold-border/15 pt-3; }
+  .comparison-mobile-row h4 { @apply font-label text-label-sm font-semibold text-on-surface; }
+  .comparison-mobile-row p { @apply font-body text-[12.5px] leading-relaxed text-on-surface-muted sm:text-sm; }
   .persona-picker { @apply flex flex-col items-start gap-2 rounded-xl border border-gold-border/25 bg-surface-container p-4 sm:flex-row sm:items-center sm:gap-4; }
   .persona-picker-label { @apply font-label text-label-md text-on-surface; }
   .persona-select { @apply min-h-11 w-full rounded-lg border border-gold-border/35 bg-surface-container-high px-3 font-body text-sm text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-mid sm:w-auto sm:min-w-48; }
@@ -153,6 +159,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .hero-phones { @apply relative h-[240px] min-h-0 sm:h-[250px]; }
   .phone-frame-back { @apply absolute left-[calc(50%-130px)] top-1/2 z-10 w-[145px]; height: 238px; transform: translateY(-50%) rotate(-7deg); }
   .phone-frame-front { @apply absolute left-[calc(50%-40px)] top-1/2 z-20 w-[145px]; height: 238px; transform: translateY(-50%) rotate(3deg); }
+}
+
+@media (max-width: 768px) {
+  .comparison-table-wrap { display: none; }
+  .comparison-mobile-cards { @apply flex flex-col gap-3; }
 }
 
 @media (prefers-reduced-motion: reduce) {
