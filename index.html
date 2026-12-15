@@ -34,11 +34,11 @@
         "url": "https://chara-ai-website.vercel.app/",
         "@id": "https://chara-ai-website.vercel.app/#app",
         "applicationCategory": "EntertainmentApplication",
-        "description": "Aplikasi Android untuk membuat karakter, bermain cerita, dan menggunakan asisten AI. Data cerita disimpan langsung di perangkat.",
+        "description": "Chara AI v1.0.2 tersedia resmi di Google Play dan Samsung Galaxy Store. Aplikasi Android untuk membuat karakter, bermain cerita, dan menggunakan asisten AI.",
         "featureList": [
           "Membuat karakter dan asisten AI sesuai keinginan",
           "Asisten GPT untuk curhat, merancang karakter, dan membuat draf Persona",
-          "Memori otomatis yang dapat diatur dan dikunci",
+          "Memori otomatis per kombinasi karakter dan Persona",
           "Menggunakan Google Gemini, OpenRouter, dan penyedia AI lainnya",
           "Riwayat obrolan dan cadangan tersimpan di perangkat",
           "Tampilan Mode Gelap dan Bahasa Indonesia atau English"
@@ -49,14 +49,14 @@
             "name": "Saldo awal Koin",
             "price": "0",
             "priceCurrency": "IDR",
-            "description": "Pengguna baru mendapat 20 balasan awal gratis untuk AI bawaan. Setiap balasan AI yang berhasil menggunakan 1 Koin."
+            "description": "20 balasan starter pertama gratis, lalu 1 Koin per balasan AI. Saran Pesan gratis dan iklan video memberi +10 Koin."
           },
           {
             "@type": "Offer",
-            "name": "Paket Pro 14 hari",
+            "name": "Pro Membership",
             "price": "15000",
             "priceCurrency": "IDR",
-            "description": "Paket Pro membuka fitur Pro selama 14 hari. Setiap balasan AI tetap menggunakan 1 Koin. Pembelian diproses melalui Google Play."
+            "description": "Chat karakter tanpa batas (0 Koin), Lanjutkan Balasan, Asisten GPT, BYOK tanpa potongan Koin, dan Check-In Harian +5 Koin."
           }
         ]
       }
@@ -84,7 +84,7 @@
               <button type="button" id="lang-id" class="language-button" aria-pressed="true" lang="id">ID</button>
               <button type="button" id="lang-en" class="language-button" aria-pressed="false" lang="en">EN</button>
             </div>
-            <a href="#download-status" data-app-link="play" class="hidden sm:inline-flex button-primary nav-cta" data-i18n="nav_download">Unduh di Google Play Store</a>
+            <a href="https://play.google.com/store/apps/details?id=com.privateai.private_ai" data-app-link="play" class="hidden sm:inline-flex button-primary nav-cta" data-i18n="nav_download">Unduh di Google Play</a>
             <button type="button" id="menu-toggle" class="menu-toggle md:hidden" aria-controls="mobile-menu" aria-expanded="false" data-i18n-aria="menu_open">
               <span class="material-symbols-outlined" aria-hidden="true">menu</span>
               <span class="sr-only" data-i18n="menu_open">Buka menu</span>
@@ -97,7 +97,7 @@
           <a href="#coins-pro" class="mobile-nav-link" data-i18n="nav_coins">Koin &amp; Pro</a>
           <a href="#faq" class="mobile-nav-link" data-i18n="nav_faq">FAQ</a>
           <a href="./about.html" class="mobile-nav-link" data-i18n="nav_about">Tentang</a>
-          <a href="#download-status" data-app-link="play" class="button-primary mt-2" data-i18n="nav_download">Unduh di Google Play Store</a>
+          <a href="https://play.google.com/store/apps/details?id=com.privateai.private_ai" data-app-link="play" class="button-primary mt-2" data-i18n="nav_download">Unduh di Google Play</a>
         </nav>
       </header>
 
@@ -109,16 +109,16 @@
               <h1 class="font-display text-[1.45rem] leading-[1.2] sm:text-3xl lg:text-[3.25rem] lg:leading-[1.1] text-on-surface text-balance" data-i18n="hero_title">Temukan teman cerita. Ciptakan dunia versimu.</h1>
               <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-lg text-on-surface-muted max-w-prose text-pretty" data-i18n="hero_subtitle">Buat karakter, mainkan cerita, atau gunakan Asisten GPT. Masuk dengan akun Google dan pilih layanan AI yang ingin kamu gunakan.</p>
               <div class="hero-download-actions flex flex-col sm:flex-row items-stretch sm:items-center gap-3 mt-2 lg:mt-0">
-                <a href="#download-status" data-app-link="play" class="button-primary button-primary-large">
+                <a href="https://play.google.com/store/apps/details?id=com.privateai.private_ai" data-app-link="play" class="button-primary button-primary-large">
                   <span class="material-symbols-outlined" aria-hidden="true">shop</span>
-                  <span data-i18n="cta_play">Unduh di Google Play Store</span>
+                  <span data-i18n="cta_play">Unduh di Google Play</span>
                 </a>
-                <a href="#download-status" data-app-link="apk" class="button-secondary button-primary-large">
-                  <span class="material-symbols-outlined" aria-hidden="true">download</span>
-                  <span data-i18n="cta_apk">Unduh APK</span>
+                <a href="https://galaxystore.samsung.com/detail/com.privateai.private_ai" data-app-link="galaxy" class="button-secondary button-primary-large">
+                  <span class="material-symbols-outlined" aria-hidden="true">shop</span>
+                  <span data-i18n="cta_galaxy">Unduh di Galaxy Store</span>
                 </a>
               </div>
-              <p id="download-status" class="download-status text-body-sm text-on-surface-muted" role="status" aria-live="polite" hidden data-i18n="download_links_soon">Tautan unduhan APK dan Google Play Store akan tersedia di sini setelah siap.</p>
+              <p class="text-body-sm text-on-surface-muted" data-i18n="store_release_note">Versi v1.0.2 tersedia resmi di Google Play dan Samsung Galaxy Store.</p>
               <div class="flex flex-wrap justify-center lg:justify-start gap-2 mt-2 lg:mt-0" aria-label="Keunggulan Chara AI" data-i18n-aria="trust_label">
                 <span class="trust-chip"><span class="material-symbols-outlined" aria-hidden="true">smartphone</span><span data-i18n="trust_private">Data di HP-mu</span></span>
                 <span class="trust-chip"><span class="material-symbols-outlined" aria-hidden="true">neurology</span><span data-i18n="trust_memory">Ingatan karakter</span></span>
@@ -161,7 +161,7 @@
               <article class="feature-card">
                 <div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">neurology</span></div>
                 <h3 class="feature-title" data-i18n="feature_memory_title">Ingatan Otomatis yang Bisa Kamu Atur</h3>
-                <p class="feature-copy" data-i18n="feature_memory_desc">Karakter dapat mengingat hal penting dari obrolan sebelumnya. Atur ingatan dan kunci fakta penting agar tidak terhapus atau tergantikan.</p>
+                <p class="feature-copy" data-i18n="feature_memory_desc">Memori otomatis mencatat konteks dan detail percakapan secara terpisah untuk setiap kombinasi karakter dan Persona.</p>
               </article>
               <article class="feature-card">
                 <div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">tune</span></div>
@@ -223,20 +223,20 @@
             <div class="max-w-3xl flex flex-col gap-gutter-sm">
               <p class="eyebrow" data-i18n="coins_eyebrow">Pilihan yang jelas dan fleksibel</p>
               <h2 class="section-heading" data-i18n="coins_heading">Coba gratis. Lanjut sesuai pilihanmu.</h2>
-              <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-lg text-on-surface-muted" data-i18n="coins_intro">Pengguna baru mendapat 20 balasan awal gratis untuk mencoba AI bawaan. Setiap balasan AI yang berhasil menggunakan 1 Koin, termasuk saat memakai kunci API pribadi.</p>
+              <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-lg text-on-surface-muted" data-i18n="coins_intro">Dapatkan 20 balasan starter gratis, lalu setiap balasan AI memakai 1 Koin. Saran Pesan gratis (0 Koin) dan langsung masuk ke kolom ketik.</p>
             </div>
             <div id="coins-carousel" class="mobile-card-carousel md:grid md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch" data-carousel>
               <article class="economy-card">
                 <div class="economy-icon"><span class="material-symbols-outlined" aria-hidden="true">redeem</span></div>
                 <p class="economy-label" data-i18n="coins_starter_label">Bonus pengguna baru</p>
                 <h3 class="economy-title" data-i18n="coins_starter_title">20 Balasan Gratis Awal</h3>
-                <p class="economy-copy" data-i18n="coins_starter_desc">Coba AI bawaan dengan 20 balasan awal gratis. Setiap balasan AI yang berhasil memakai 1 Koin. Koin dapat ditambah dengan menonton video iklan opsional.</p>
+                <p class="economy-copy" data-i18n="coins_starter_desc">20 balasan starter pertama gratis, lalu setiap balasan AI memakai 1 Koin. Saran Pesan gratis (0 Koin) dan langsung masuk ke kolom ketik.</p>
               </article>
               <article class="economy-card">
                 <div class="economy-icon"><span class="material-symbols-outlined" aria-hidden="true">smart_display</span></div>
                 <p class="economy-label" data-i18n="coins_reward_label">Pilihan kapan saja</p>
                 <h3 class="economy-title" data-i18n="coins_reward_title">Koin Gratis (+10 Koin)</h3>
-                <p class="economy-copy" data-i18n="coins_reward_desc">Tonton video iklan pilihanmu sampai selesai untuk mendapat 10 Koin.</p>
+                <p class="economy-copy" data-i18n="coins_reward_desc">Tonton video iklan sampai selesai untuk mendapat +10 Koin.</p>
               </article>
               <article class="economy-card economy-card-pro">
                 <div class="economy-icon"><span class="material-symbols-outlined" aria-hidden="true">workspace_premium</span></div>
@@ -244,7 +244,7 @@
                 <h3 class="economy-title" data-i18n="coins_pro_title">Paket Pro</h3>
                 <p class="economy-price text-2xl sm:text-3xl" data-i18n="coins_pro_price">Rp15.000 / 2 Minggu</p>
                 <p class="economy-unlimited"><span aria-hidden="true">★</span> <span data-i18n="coins_pro_unlimited">Fitur Pro selama 14 hari</span></p>
-                <p class="economy-copy" data-i18n="coins_pro_desc">Pro Membership membuka fitur Pro selama 14 hari. Setiap balasan AI tetap menggunakan 1 Koin.</p>
+                <p class="economy-copy" data-i18n="coins_pro_desc">Chat karakter tanpa batas (0 Koin), Lanjutkan Balasan, Asisten GPT, dan BYOK tanpa potongan Koin. Check-In Harian Paket Pro memberi +5 Koin per hari.</p>
               </article>
             </div>
             <div class="carousel-dots md:hidden" data-carousel-dots="coins-carousel" role="group" aria-label="Posisi kartu koin" data-i18n-aria="carousel_coins_label">
@@ -252,7 +252,7 @@
               <button type="button" class="carousel-dot" data-slide="1" aria-label="Kartu 2 dari 3"></button>
               <button type="button" class="carousel-dot" data-slide="2" aria-label="Kartu 3 dari 3"></button>
             </div>
-            <p class="economy-note"><span class="material-symbols-outlined" aria-hidden="true">info</span><span data-i18n="coins_note">Setiap balasan AI yang berhasil menggunakan 1 Koin, baik dengan AI bawaan maupun kunci API pribadi. Video iklan opsional memberi 10 Koin; Pro Membership membuka fitur Pro selama 14 hari dan tidak menghapus biaya Koin per balasan. Biaya layanan AI pilihanmu mengikuti penyedia tersebut.</span></p>
+            <p class="economy-note"><span class="material-symbols-outlined" aria-hidden="true">info</span><span data-i18n="coins_note">20 balasan starter pertama gratis, lalu balasan AI memakai 1 Koin. Saran Pesan gratis (0 Koin), iklan video memberi +10 Koin, dan Check-In Harian Paket Pro memberi +5 Koin per hari. Biaya layanan AI pilihanmu dapat berlaku terpisah.</span></p>
           </div>
         </section>
 
@@ -282,11 +282,11 @@
               </details>
               <details class="faq-item">
                 <summary class="faq-summary" aria-expanded="false"><span data-i18n="faq_q5">Bagaimana ingatan otomatis dan kunci ingatan bekerja?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
-                <div class="faq-answer"><p data-i18n="faq_a5">Karakter dapat mengingat fakta penting dari obrolan sebelumnya. Kamu bisa mengatur isi ingatan dan mengunci hal penting agar tidak terhapus atau tergantikan.</p></div>
+                <div class="faq-answer"><p data-i18n="faq_a5">Memori otomatis mencatat konteks dan detail percakapan secara terpisah untuk setiap kombinasi karakter dan Persona.</p></div>
               </details>
               <details class="faq-item">
                 <summary class="faq-summary" aria-expanded="false"><span data-i18n="faq_q6">Bagaimana aturan Koin dan Paket Pro?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
-                <div class="faq-answer"><p data-i18n="faq_a6">Pengguna baru mendapat 20 balasan awal gratis untuk AI bawaan. Setiap balasan AI yang berhasil, termasuk dengan kunci API pribadi, memakai 1 Koin. Selesaikan video iklan opsional untuk mendapat 10 Koin. Pro Membership membuka fitur Pro selama 14 hari, tetapi balasan AI tetap memakai 1 Koin.</p></div>
+                <div class="faq-answer"><p data-i18n="faq_a6">20 balasan starter pertama gratis, lalu balasan AI memakai 1 Koin. Saran Pesan gratis (0 Koin), menonton iklan memberi +10 Koin. Pro memberi chat karakter tanpa batas (0 Koin), Lanjutkan Balasan, Asisten GPT, BYOK tanpa potongan Koin, dan Check-In Harian +5 Koin per hari.</p></div>
               </details>
               <details class="faq-item">
                 <summary class="faq-summary" aria-expanded="false"><span data-i18n="faq_q7">Bagaimana cara memindahkan data saat ganti HP?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
@@ -304,10 +304,16 @@
             <div class="closing-cta flex flex-col items-center gap-3 rounded-2xl border border-gold-border/30 bg-surface-container p-5 text-center sm:gap-4 sm:p-8">
               <h2 class="font-headline text-[1.2rem] font-semibold leading-snug text-on-surface sm:text-2xl" data-i18n="closing_cta_title">Siap memulai ceritamu?</h2>
               <p class="max-w-xl font-body text-[12.5px] leading-relaxed text-on-surface-muted sm:text-sm" data-i18n="closing_cta_desc">Unduh Chara AI untuk membuat karakter, bermain cerita, dan mencoba asisten GPT.</p>
-              <a href="#download-status" data-app-link="play" class="button-primary button-primary-large closing-cta-button">
-                <span class="material-symbols-outlined" aria-hidden="true">download</span>
-                <span data-i18n="closing_cta_button">Unduh di Google Play Store</span>
-              </a>
+              <div class="hero-download-actions flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                <a href="https://play.google.com/store/apps/details?id=com.privateai.private_ai" data-app-link="play" class="button-primary button-primary-large closing-cta-button">
+                  <span class="material-symbols-outlined" aria-hidden="true">shop</span>
+                  <span data-i18n="closing_cta_button">Unduh di Google Play</span>
+                </a>
+                <a href="https://galaxystore.samsung.com/detail/com.privateai.private_ai" data-app-link="galaxy" class="button-secondary button-primary-large closing-cta-button">
+                  <span class="material-symbols-outlined" aria-hidden="true">shop</span>
+                  <span data-i18n="closing_cta_galaxy">Unduh di Galaxy Store</span>
+                </a>
+              </div>
             </div>
           </div>
         </section>

@@ -33,7 +33,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .phone-frame img { @apply block h-full w-full rounded-[1rem] object-cover; aspect-ratio: 720 / 1640; }
   .phone-frame-back { @apply z-10 w-[43%] -rotate-3 opacity-85; }
   .phone-frame-front { @apply z-20 w-[49%] rotate-2; }
-  .download-status { @apply max-w-prose rounded-md border border-gold-border/20 bg-surface-container/60 px-4 py-3; }
   .eyebrow { @apply font-label text-[10px] uppercase tracking-[.16em] text-gold-mid sm:text-label-sm; }
   .section-heading { @apply font-headline text-[1.3rem] leading-[1.25] text-on-surface text-balance sm:text-2xl lg:text-4xl; }
   .mobile-card-carousel { @apply -mx-4 flex snap-x snap-mandatory items-stretch gap-3 overflow-x-auto px-4 pb-3 md:mx-0 md:grid md:auto-rows-fr md:overflow-visible md:px-0 md:pb-0; scrollbar-width: none; }

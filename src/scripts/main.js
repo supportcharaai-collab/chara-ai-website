@@ -133,32 +133,18 @@ document.querySelectorAll('[data-carousel]').forEach((carousel) => {
   updateActiveDot();
 });
 
-const downloadStatus = document.getElementById('download-status');
-const configuredLinks = { apk: APP_LINKS.apkReleaseUrl, play: APP_LINKS.playStoreUrl };
+const configuredLinks = {
+  play: APP_LINKS.googlePlayUrl,
+  galaxy: APP_LINKS.galaxyStoreUrl,
+};
 
 document.querySelectorAll('[data-app-link]').forEach((link) => {
   const url = configuredLinks[link.dataset.appLink]?.trim();
   if (url) {
     link.href = url;
-    if (link.dataset.appLink === 'apk') {
-      link.download = 'Chara-AI-v1.0.2-release.apk';
-    } else {
-      link.target = '_blank';
-      link.rel = 'noopener noreferrer';
-    }
-    return;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
   }
-
-  link.addEventListener('click', (event) => {
-    event.preventDefault();
-    if (downloadStatus) downloadStatus.hidden = false;
-    if (mobileMenu?.contains(link)) setMobileMenu(false);
-  });
-  link.addEventListener('keydown', (event) => {
-    if (event.key !== 'Enter' && event.key !== ' ') return;
-    event.preventDefault();
-    link.click();
-  });
 });
 
 const sectionLinks = document.querySelectorAll('.nav-link[href^="#"]');
