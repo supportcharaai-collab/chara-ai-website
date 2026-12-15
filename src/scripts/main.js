@@ -134,8 +134,8 @@ document.querySelectorAll('[data-carousel]').forEach((carousel) => {
 });
 
 const configuredLinks = {
-  play: APP_LINKS.googlePlayUrl,
-  galaxy: APP_LINKS.galaxyStoreUrl,
+  uptodown: APP_LINKS.uptodownUrl,
+  apkpure: APP_LINKS.apkpureUrl,
 };
 
 document.querySelectorAll('[data-app-link]').forEach((link) => {
