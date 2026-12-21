@@ -259,7 +259,9 @@ if (heroSection && mobileDownloadBar && 'IntersectionObserver' in window) {
 }
 
 const installDialog = document.querySelector('[data-install-dialog]');
-document.querySelector('[data-install-dialog-open]')?.addEventListener('click', () => installDialog?.showModal());
+document.querySelectorAll('[data-install-dialog-open]').forEach((button) => {
+  button.addEventListener('click', () => installDialog?.showModal());
+});
 document.querySelector('[data-install-dialog-close]')?.addEventListener('click', () => installDialog?.close());
 installDialog?.addEventListener('click', (event) => {
   if (event.target === installDialog) installDialog.close();
@@ -305,6 +307,7 @@ function showToast(message) {
 }
 
 document.querySelector('[data-copy-page]')?.addEventListener('click', async () => {
+  installDialog?.close();
   const lang = document.documentElement.lang === 'en' ? 'en' : 'id';
   try {
     if (navigator.clipboard?.writeText) {

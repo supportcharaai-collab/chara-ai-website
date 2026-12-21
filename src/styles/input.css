@@ -169,7 +169,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .hero-download-actions > a { @apply px-3 text-sm; }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 767px) {
   .comparison-table-wrap { display: none; }
   .comparison-mobile-cards { @apply flex flex-col gap-3; }
 }
@@ -224,15 +224,17 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .sticky-app-info { @apply flex min-w-0 flex-col font-label leading-tight; }
   .sticky-app-info strong { @apply truncate text-xs text-on-surface; }
   .sticky-app-info span { @apply mt-0.5 text-[10px] text-on-surface-muted; }
-  .mobile-hero-links { @apply hidden; }
-  .mobile-play-status { @apply hidden; }
   .desktop-play-status { @apply inline-flex; }
+  .footer-play-status { @apply hidden; }
   .api-guide-toggle { @apply hidden; }
   .api-guide-details[hidden] { display: none; }
   .install-dialog { @apply m-0 w-full max-w-none rounded-t-2xl border border-gold-border/30 bg-surface-container p-0 text-on-surface; position: fixed; inset: auto 0 0; max-height: min(80vh, 32rem); }
   .install-dialog::backdrop { @apply bg-black/70 backdrop-blur-sm; }
   .install-dialog-panel { @apply relative flex flex-col gap-4 p-5 pb-8; }
   .install-dialog-panel ol { @apply ml-5 flex list-decimal flex-col gap-3 pr-3 font-body text-sm leading-relaxed text-on-surface-muted; }
+  .install-dialog-actions { @apply flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-gold-border/20 pt-4 font-label text-sm text-gold-light; }
+  .install-dialog-actions a { @apply underline decoration-gold-border/40 underline-offset-4; }
+  .install-dialog-actions button { @apply underline decoration-gold-border/40 underline-offset-4; }
   .install-dialog-close { @apply absolute right-4 top-3 flex h-9 w-9 items-center justify-center rounded-full border border-gold-border/30 bg-surface-container-high text-xl text-gold-light; }
   .site-toast { @apply pointer-events-none fixed bottom-20 left-1/2 z-[60] -translate-x-1/2 rounded-full border border-gold-border/30 bg-surface-container-high px-4 py-2 font-body text-xs text-on-surface opacity-0 shadow-xl transition-opacity md:bottom-6; }
   .site-toast.is-visible { @apply opacity-100; }
@@ -250,26 +252,24 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .hero-screen-track { @apply justify-center overflow-visible px-0; }
   .hero-phone-frame { @apply w-[min(21vw,15.25rem)] snap-none; }
   .hero-screen-dots { @apply hidden; }
-  .hero-help-row, .apk-install-steps { @apply hidden; }
+  .apk-install-steps { @apply hidden; }
   .hero-download-actions > a { @apply px-3 text-sm; }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 767px) {
   .comparison-table-wrap { display: none; }
   .comparison-mobile-cards { @apply flex flex-col gap-3; }
   .character-showcase-grid.mobile-card-carousel { @apply -mx-4 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-3; }
   .character-showcase-grid.mobile-card-carousel > .showcase-card { @apply w-[min(78vw,20rem)] shrink-0 snap-start; }
   .hero-copy { @apply gap-3; }
-  .hero-meta { @apply flex-col items-center; }
+  .hero-meta { @apply hidden; }
   .hero-apkpure-download { display: none !important; }
   .hero-meta .google-play-status { @apply hidden; }
   .desktop-play-status { @apply hidden; }
-  .apk-install-note { @apply text-[11px]; }
-  .mobile-hero-links { @apply flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-label text-[11px] text-gold-light; }
-  .mobile-hero-links button, .mobile-hero-links a { @apply underline decoration-gold-border/40 underline-offset-2; }
+  .mobile-install-row { @apply flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-label text-[10px] leading-relaxed text-on-surface-muted; }
+  .mobile-install-row button { @apply text-gold-light underline decoration-gold-border/40 underline-offset-2; }
+  .mobile-install-row > span:last-child { @apply text-center; }
   .hero-help-row { @apply hidden; }
-  .mobile-play-status { @apply mt-1 inline-flex items-center gap-1.5 self-center rounded-full border border-gold-border/20 bg-surface-container/70 px-3 py-1 font-label text-[10px] text-on-surface-muted; }
-  .mobile-play-status svg { @apply h-3.5 w-3.5 fill-none stroke-gold-mid stroke-[1.6]; }
   .feature-card { @apply min-h-[220px] justify-start gap-3; }
   .feature-card-heading { @apply flex items-center gap-3; }
   .feature-card-heading .feature-icon { @apply h-10 w-10 shrink-0 rounded-full text-base; }
@@ -285,13 +285,27 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .mobile-download-bar { @apply flex items-center justify-between gap-3; }
   .mobile-download-bar .button-primary { @apply min-w-[5.5rem]; }
   .hero-mockup-column { @apply mt-1; }
+  .hero-phones { @apply h-auto; }
   .hero-screen-track { @apply justify-start gap-3; }
-  .hero-phone-frame { @apply w-[min(74vw,18rem)]; }
+  .hero-screen-track { padding-left: 1rem; padding-right: 1rem; }
+  .hero-phone-frame { @apply w-[min(42vw,9rem)]; }
+  .hero-phone-frame img { object-fit: contain; }
+  .hero-download-actions { @apply flex-row gap-2; }
+  .hero-download-actions > a { @apply min-h-11 min-w-0 flex-1 gap-1.5 rounded-xl px-2 text-[11px] leading-tight; }
+  .hero-download-actions .download-icon { @apply hidden; }
+  .hero-apkpure-download { display: inline-flex !important; }
+  .mobile-install-row { @apply mt-0.5; }
+  .footer-play-status { @apply mb-4 flex justify-center; }
+  .footer-play-status .google-play-status { @apply inline-flex; }
   .closing-download-actions { @apply max-w-xl; }
   .site-footer { padding-bottom: calc(3.75rem + env(safe-area-inset-bottom)); }
 }
 
-@media (min-width: 769px) {
+@media (min-width: 768px) {
+  .hero-copy { order: 0; }
+  .hero-mockup-column { order: 1; }
+  .mobile-install-row { display: none; }
+  .hero-help-row { @apply flex; }
   .api-guide-details { display: contents; }
   .install-dialog { @apply left-1/2 top-1/2 bottom-auto w-[min(92vw,34rem)] -translate-x-1/2 -translate-y-1/2 rounded-2xl; }
   .install-dialog-panel { @apply p-7; }

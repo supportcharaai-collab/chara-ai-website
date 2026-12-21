@@ -1,4 +1,4 @@
-# Chara AI - Ringkasan Rencana Website Phase 01-17 (Plan 1)
+# Chara AI - Ringkasan Rencana Website Phase 01-19 (Plan 1)
 
 ## Metadata & arsitektur website
 
@@ -36,6 +36,7 @@ Catatan sumber lama merujuk indeks arsip yang tidak termasuk dokumen website yan
 | PHASE 16 | Done | Akurasi akses Guest/Google, starter Koin, tema, dan layout responsif |
 | PHASE 17 | Done | Hierarki unduhan, WebP, QR lokal, dan penyempurnaan mobile/desktop |
 | PHASE 18 | Done | Pemadatan mobile, sticky download, panduan instalasi/API, dan penghapusan konten duplikat |
+| PHASE 19 | Done | Mockup mobile di atas Hero, CTA dua kolom, dan bantuan instalasi dalam modal |
 
 ## Ringkasan per phase
 
@@ -169,3 +170,13 @@ Catatan sumber lama merujuk indeks arsip yang tidak termasuk dokumen website yan
 - **Translations and implementation:** updated Indonesian and English copy and removed translation keys for the deleted play-style section. `src/scripts/links.js`, protected association/ad files, and public image assets were not edited.
 - **Validation:** build and output integrity checks are recorded below after this phase implementation. Browser viewport checks were not available in this environment.
 - **Consolidation:** preserved the full PHASE 01-17 history while renaming this active plan to `PHASE 01-18 plan 1.md`; updated the documentation index and release checklist references.
+
+
+### PHASE 19 - Mobile hero order and compact downloads
+
+- **Hero mobile:** the phone mockup is visually ordered above the headline below the `md` breakpoint. Screens are scaled down, retain horizontal swipe, and use `object-fit: contain` so screenshot content is not cropped vertically. Desktop ordering remains unchanged.
+- **Download actions:** Hero buttons use compact equal-width columns with the version-independent labels `Unduh APK` and `Unduh di APKPure` (localized in English). The mobile helper line reads `Cara pasang`, `68.3 MB`, and developer signing status. Sticky download now shows `Chara AI`, `68,3 MB`, and `Unduh` without a version number.
+- **Installation modal:** moved Open in Chrome and Copy page link actions into the `Cara pasang` dialog alongside the installation steps. The mobile Hero no longer displays Open in Chrome. Google Play status moved from the Hero mockup to the footer on mobile; desktop availability status remains.
+- **i18n:** updated ID/EN button, modal, and sticky labels. `chara_ai_lang` storage behavior is unchanged.
+- **Validation:** `npm run build` completed successfully (exit code 0; measured wall duration 3.85 seconds). Tailwind completed in 1,003 ms and Vite built four pages in 583 ms. The ID and EN dictionaries have 271 keys each with no duplicates; all 368 translated attribute occurrences (252 distinct keys) across four pages map to both dictionaries. Browser viewport and manual Android checks were not available in this run. `dist/app-ads.txt` and `dist/.well-known/assetlinks.json` were present after build; their protected source files were not edited.
+- **Consolidation:** kept all PHASE 01-18 history and renamed this document to `PHASE 01-19 plan 1.md`; updated links in `docs/README.md` and `docs/DEPLOYMENT_CHECKLIST.md`.

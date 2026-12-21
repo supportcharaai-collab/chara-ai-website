@@ -2,7 +2,7 @@
 
 ## Direct index
 
-- [PHASE 01-18 plan 1.md](<PHASE 01-18 plan 1.md>) - consolidated website phase history and implementation notes.
+- [PHASE 01-19 plan 1.md](<PHASE 01-19 plan 1.md>) - consolidated website phase history and implementation notes.
 - [DEPLOYMENT_CHECKLIST.md](DEPLOYMENT_CHECKLIST.md) - build, publication, and release checks.
 - [DESIGN_INVENTORY.md](DESIGN_INVENTORY.md) - source design and published asset inventory.
 
@@ -23,4 +23,4 @@ npm run build
 Verify the generated `dist/` output and the official download links before publication. Do not substitute guessed URLs for missing official links.
 
 
-Latest PHASE 18 verification: `npm run build` completed successfully (exit code 0); Vite built four pages. Indonesian and English contain 273 matching translation keys, with no missing keys among the translated attributes in the four HTML pages. The three screenshot WebP files, `dist/app-ads.txt`, and `dist/.well-known/assetlinks.json` are present. Protected source hashes match their pre-phase values. Browser viewport checks were unavailable because this environment has no browser automation package or browser executable. The active GitHub Releases v1.0.3 and APKPure links remain configured; Google Play remains unavailable.
+Latest PHASE 19 verification: `npm run build` passed (exit code 0; wall duration 3.85 seconds). The ID and EN dictionaries each have 271 unique matching keys, and all 368 translated attribute occurrences across four pages map successfully. Protected source hashes are unchanged and both protected files are present in `dist/`. Browser viewport and manual Android checks were not run.
