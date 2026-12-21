@@ -26,7 +26,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .trust-chip .material-symbols-outlined { @apply text-gold-mid; }
   .release-note { @apply w-full max-w-xl rounded-xl border border-gold-border/35 bg-surface-container/90 px-4 py-3 text-left shadow-lg; }
   .release-note-title { @apply mb-2 font-headline text-sm font-semibold text-gold-light sm:text-base; }
-  .release-note-list { @apply grid grid-cols-1 gap-1 font-body text-[11px] leading-relaxed text-on-surface-muted sm:grid-cols-3 sm:gap-3 sm:text-xs; }
+  .release-note-list { @apply grid grid-cols-1 gap-1 font-body text-[11px] leading-relaxed text-on-surface-muted sm:grid-cols-2 sm:gap-3 sm:text-xs; }
   .release-note-list li { @apply flex items-start gap-1.5; }
   .release-note-list li::before { content: '•'; @apply text-gold-mid; }
   .brand-logo { @apply shrink-0 bg-surface-container object-cover; }
@@ -118,6 +118,13 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .carousel-dot { @apply h-2 w-2 rounded-full bg-on-surface-muted/40 transition-colors; }
   .carousel-dot.is-active { @apply w-5 bg-gold-mid; }
   .closing-cta-button { @apply rounded-xl py-2.5 text-[13px] md:rounded-2xl lg:py-3.5 lg:text-label-lg; }
+  .closing-download-actions { @apply w-full max-w-sm; }
+  .android-apk-badge { @apply flex w-full items-center gap-4 rounded-xl border border-neutral-500/50 bg-neutral-950 px-4 py-2.5 text-left text-white transition-colors hover:border-gold-border/50 hover:bg-neutral-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-mid focus-visible:ring-offset-2 focus-visible:ring-offset-surface; }
+  .android-apk-mark { @apply flex w-12 shrink-0 flex-col items-center gap-0.5 text-[9px] font-bold tracking-widest text-[#3ddc84]; }
+  .android-apk-mark svg { @apply h-7 w-7 fill-current; }
+  .android-apk-copy { @apply flex min-w-0 flex-col gap-0.5 font-body text-xs text-white/75; }
+  .android-apk-copy strong { @apply text-base font-medium leading-tight text-white sm:text-lg; }
+  .closing-download-actions [aria-disabled="true"] { @apply cursor-not-allowed opacity-70; }
   .legal-header { @apply sticky top-0 z-40 border-b border-gold-border/20 bg-surface/95 backdrop-blur-xl; }
   .legal-header-top { @apply flex min-h-16 items-center justify-between gap-3 py-2 md:min-h-[4.5rem]; }
   .legal-brand { @apply inline-flex items-center gap-2 rounded-md font-label text-label-sm text-on-surface-muted transition-colors hover:text-gold-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-mid sm:text-label-md; }

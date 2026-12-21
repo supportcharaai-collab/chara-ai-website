@@ -31,6 +31,7 @@ function changeLanguage(language) {
   const lang = applyLanguage(language);
   updateCarouselIndicatorLabels(lang);
   updatePersonaPreviews();
+  updateAppLinks(lang);
   try {
     localStorage.setItem(STORAGE_KEY, lang);
   } catch {
@@ -148,18 +149,48 @@ document.querySelectorAll('[data-carousel]').forEach((carousel) => {
 });
 
 const configuredLinks = {
-  uptodown: APP_LINKS.uptodownUrl,
+  googleplay: APP_LINKS.googlePlayUrl,
   apkpure: APP_LINKS.apkpureUrl,
+  github: APP_LINKS.githubReleasesApkUrl,
 };
 
-document.querySelectorAll('[data-app-link]').forEach((link) => {
-  const url = configuredLinks[link.dataset.appLink]?.trim();
-  if (url) {
-    link.href = url;
-    link.target = '_blank';
-    link.rel = 'noopener noreferrer';
-  }
-});
+function updateAppLinks(language = document.documentElement.lang === 'en' ? 'en' : 'id') {
+  document.querySelectorAll('[data-app-link]').forEach((link) => {
+    const url = configuredLinks[link.dataset.appLink]?.trim();
+    if (url) {
+      link.onclick = null;
+      link.href = url;
+      link.removeAttribute('aria-disabled');
+      link.removeAttribute('data-link-unavailable');
+      if (link.dataset.appLink === 'github') {
+        link.removeAttribute('target');
+        link.removeAttribute('rel');
+        link.setAttribute('download', '');
+      } else {
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+      }
+      return;
+    }
+
+    link.href = '#';
+    link.removeAttribute('target');
+    link.removeAttribute('rel');
+    link.removeAttribute('download');
+    link.setAttribute('aria-disabled', 'true');
+    link.onclick = (event) => event.preventDefault();
+    const unavailableKey = link.dataset.linkUnavailable;
+    if (unavailableKey) {
+      const label = translations[language][unavailableKey];
+      const text = link.matches('[data-i18n]') ? link : link.querySelector('[data-i18n]');
+      if (text && label) text.textContent = label;
+      if (label) {
+        const item = link.dataset.appLink === 'github' ? translations[language].android_apk : '';
+        link.setAttribute('aria-label', item ? `${label}: ${item}` : label);
+      }
+    }
+  });
+}
 
 const sectionLinks = document.querySelectorAll('.nav-link[href^="#"]');
 if ('IntersectionObserver' in window && sectionLinks.length) {

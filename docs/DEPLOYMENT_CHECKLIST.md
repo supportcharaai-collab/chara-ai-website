@@ -13,7 +13,7 @@
 
 ## After the app is published on Google Play
 
-- Configure official download links in `src/scripts/links.js`: set `apkDriveUrl` to the published Chara AI APK file on Google Drive and `playStoreUrl` to the official Chara AI Google Play Store listing. Replace the empty strings only after each destination is ready; until then, the buttons show a localized availability message. These values are shared by the Hero and Google Play navigation button, so no HTML edits are needed. Do not publish guessed URLs.
+- Configure official download links in `src/scripts/links.js`: set `googlePlayUrl` to the official Chara AI Google Play Store listing and `githubReleasesApkUrl` to a published Chara AI APK asset. Keep a value empty until its destination is confirmed; unavailable buttons show a localized message. `apkpureUrl` holds the APKPure listing. These values are shared by the website download buttons, so no HTML edits are needed. Do not publish guessed URLs.
 - Add the official support channel to `src/scripts/i18n.js` (`footer_support`, `legal_footer_support`, `privacy_s6_body`, and `terms_s6_body`) in both languages. Update the privacy and terms pages, then rebuild and republish. Do not use an address until it is confirmed as an official support channel.
 - In Google Play Console, open the app’s **App content** declarations and enter the public HTTPS URL for `privacy.html` in the Privacy policy field. Review and submit the Data Safety declaration so it matches the released app and every SDK actually included. Google requires the listing disclosure to match the app’s real data handling. [Play Console policy guidance](https://support.google.com/googleplay/android-developer/answer/9859455)
 - Add the real developer website to the Google Play store listing’s support/contact details. AdMob uses that listed website to locate the root-level `app-ads.txt` file. [AdMob `app-ads.txt` setup](https://support.google.com/admob/answer/9363762)
@@ -23,5 +23,5 @@
 ## Final release check
 
 - Rebuild after any post-launch URL or contact edits.
-- Recheck `privacy.html`, `terms.html`, `about.html`, language switching, mobile navigation, and the real Google Play URL on desktop and mobile.
+- Recheck `privacy.html`, `terms.html`, `about.html`, language switching, mobile navigation, and the real Google Play, APKPure, and GitHub Releases URLs on desktop and mobile.
 - Confirm `app-ads.txt` is served as plain text and matches the publisher snippet shown in the AdMob account.

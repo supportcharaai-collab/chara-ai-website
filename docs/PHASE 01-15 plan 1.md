@@ -1,11 +1,11 @@
-# Chara AI - Ringkasan Rencana Website Phase 01-12 (Plan 1)
+# Chara AI - Ringkasan Rencana Website Phase 01-15 (Plan 1)
 
 ## Metadata & arsitektur website
 
 - **Produk:** Website resmi Chara AI
 - **Stack:** Vite multi-page dengan `index.html`, `about.html`, `privacy.html`, dan `terms.html`; Tailwind CSS.
 - **Lokalisasi:** `ID`/`EN` persisten di `localStorage` (`chara_ai_lang`).
-- **Tautan unduhan terpusat:** `src/scripts/links.js` melalui `APP_LINKS.apkDriveUrl` dan `APP_LINKS.playStoreUrl`.
+- **Tautan unduhan terpusat:** `src/scripts/links.js` melalui `APP_LINKS.googlePlayUrl`, `APP_LINKS.apkpureUrl`, dan `APP_LINKS.githubReleasesApkUrl`.
 - **AdMob:** `public/app-ads.txt` memuat publisher `pub-2838098757607858`.
 - **Aset:** screenshot/logo asli dari `Design/images/`, disalin untuk publikasi ke `public/assets/`.
 - **Responsivitas:** audit mobile `360px` hingga desktop `1440px`.
@@ -29,7 +29,10 @@ Catatan sumber lama merujuk indeks arsip yang tidak termasuk dokumen website yan
 | PHASE 09 | Done | Proporsi kartu, FAQ, footer dan Hero |
 | PHASE 10 | Done | Copy ramah pengguna, fitur, dan panduan API Key |
 | PHASE 11 | Done | Sinkronisasi fitur dan perilaku unduhan |
-| PHASE 12 | Done | Migrasi unduhan APK ke GitHub Releases |
+| PHASE 12 | Done | Migrasi unduhan APK ke GitHub Releases (jalur historis; diselaraskan kembali pada PHASE 15) |
+| PHASE 13 | Done | Sinkronisasi informasi produk dengan PHASE 32 aplikasi |
+| PHASE 14 | Done | Informasi produk dan legal dengan bahasa sederhana |
+| PHASE 15 | Done | Google Play, badge APK GitHub Releases, dan catatan rilis v1.0.3 |
 
 ## Ringkasan per phase
 
@@ -66,7 +69,7 @@ Catatan sumber lama merujuk indeks arsip yang tidak termasuk dokumen website yan
 ### PHASE 06 — CTA dan link terpusat
 
 - **Tujuan:** menyederhanakan Hero dan menyiapkan tautan unduhan tanpa URL palsu.
-- **Perubahan kunci:** galeri tiga tab dihapus; CTA APK dan Google Play disediakan; `src/scripts/links.js` mengatur `APP_LINKS.apkDriveUrl`/`playStoreUrl` dan fallback pesan ketersediaan.
+- **Perubahan kunci:** galeri tiga tab dihapus; CTA APK dan Google Play disediakan; `src/scripts/links.js` mengatur `APP_LINKS.apkDriveUrl`/`playStoreUrl` dan fallback pesan ketersediaan; nama properti tersebut adalah konfigurasi historis yang digantikan pada PHASE 15.
 - **Audit/build:** sinkronisasi key i18n, responsivitas 360–1440px dan console dinyatakan lolos; `npm run build` berhasil (exit code 0).
 
 ### PHASE 07 — Hero mobile
@@ -97,12 +100,12 @@ Catatan sumber lama merujuk indeks arsip yang tidak termasuk dokumen website yan
 
 - Audit aplikasi mengonfirmasi karakter pribadi, mode Asisten GPT, duplikasi karakter, memori otomatis/terkunci, Gemini/OpenRouter/Groq/provider khusus, cadangan dan pemulihan lokal, serta tema Gelap/AMOLED/Terang dengan Bahasa Indonesia/English.
 - Katalog publik/komunitas tidak ditemukan; klaim berbagi publik, ulasan, pelaporan, dan pemblokiran dihapus. Aplikasi juga tidak mendukung klaim Pro bebas iklan atau penyimpanan API Key terenkripsi yang terverifikasi, sehingga janji tersebut dihapus. Website mempertahankan bonus pengguna baru 20 Koin, hadiah iklan pilihan +10 Koin, dan rincian Pro Rp15.000 / 2 minggu.
-- Perilaku tombol APK terverifikasi sebagai unduhan langsung dari Drive tanpa tab baru; tautan Play Store tetap kosong.
+- Perilaku tombol APK terverifikasi sebagai unduhan langsung dari Drive tanpa tab baru; tautan Play Store tetap kosong. Jalur Drive ini historis dan digantikan pada PHASE 15.
 - Validasi tercatat: build website lulus (exit code 0), i18n memiliki 169 kunci per bahasa dan 163 atribut terjemahan HTML terpetakan, serta 24 kombinasi bahasa/viewport lulus tanpa horizontal overflow.
 
 ### PHASE 12 - Migrasi unduhan APK ke GitHub Releases
 
-- Pengaturan APK website menunjuk ke asset GitHub Release tag `v1.0.2`, `Chara-AI-v1.0.2-release.apk`; URL Play Store tetap kosong. Tombol APK mengunduh langsung tanpa membuka tab kosong.
+- Catatan historis: konfigurasi APK menunjuk asset GitHub Release tag `v1.0.2`, `Chara-AI-v1.0.2-release.apk`; URL Play Store tetap kosong. Pada PHASE 15 aset lama ini dicatat sebagai referensi historis, bukan sebagai rilis terverifikasi v1.0.3. Pada konfigurasi saat itu tombol APK mengunduh langsung tanpa membuka tab kosong.
 - `flutter build apk --release --no-pub` tercatat lulus (exit code 0); APK berukuran 68.944.700 byte dan hanya disalin di bawah output build proyek Android. SHA-256 yang tercatat adalah `96E8174CFCB8CB190C1193CDEDB68AD8097FD29ABCFC99262BB4EEE72DDF6F17`.
 - GitHub CLI belum tersedia saat pemeriksaan; URL asset publik memberi 404 sehingga unggahan rilis masih menunggu publikasi manual. URL yang dikonfigurasi tidak boleh dianggap unduhan publik terverifikasi sebelum asset diunggah dan diperiksa.
 - Validasi website tercatat: `npm run build` lulus (exit code 0); tautan konfigurasi menuju GitHub Release dan tidak ada APK yang disalin ke repositori website.
@@ -123,3 +126,12 @@ Catatan sumber lama merujuk indeks arsip yang tidak termasuk dokumen website yan
 - Language audit: ID and EN each have 174 keys. All 258 translation attributes across the four HTML pages map to both dictionaries; no missing translation keys. The four pages load the shared language script and store the selected language under `chara_ai_lang`.
 - Build: after installing the locked dependencies with `npm ci`, `npm run build` completed with Tailwind CSS and Vite building all four HTML pages (exit code 0). Browserslist reported that `caniuse-lite` is outdated; it did not block the build. A browser-based visual check at 360px and 1440px was not run in this environment.
 - Constraints: no APK was copied into this repository; `.env.local`, `.vercel`, credentials, `public/app-ads.txt`, and package manifests were not modified.
+
+### PHASE 15 - Google Play, APK Android, dan catatan rilis v1.0.3
+
+- **Tujuan:** mengganti jalur Uptodown dengan Google Play Store dan menyediakan jalur unduhan APK dari GitHub Releases tanpa URL tebakan.
+- **Perubahan kunci:** CTA navigasi, Hero, dan CTA penutup memakai `APP_LINKS.googlePlayUrl`; URL kosong sehingga tombol menampilkan fallback terlokalkan. CTA penutup menambahkan badge Android APK di bawah APKPure, mengambil jalur dari `APP_LINKS.githubReleasesApkUrl`; properti menunjuk aset APK aktif v1.0.3, kini selaras dengan Catatan Rilis website v1.0.3, tanpa membuka tab baru. `APP_LINKS.apkpureUrl` dipertahankan. Catatan rilis v1.0.3 ID/EN memuat lima pembaruan produk yang ditentukan untuk Lumi/Nara, pemuatan awal dan sesi Google, Guest/koin/Eksplorasi/iklan, draf Asisten GPT/lencana Koin, serta penyaringan konten dan roleplay.
+- **Properti tautan aktual:** `googlePlayUrl` kosong; `apkpureUrl` tetap `https://apkpure.com/p/com.privateai.private_ai`; `githubReleasesApkUrl` kini memakai `https://github.com/supportcharaai-collab/chara-ai-website/releases/download/v1.0.3/CharaAI.v1.0.3.apk` (tag `v1.0.3`, nama `CharaAI.v1.0.3.apk`). Verifikasi HEAD berakhir HTTP 302 -> 200; respons akhir memiliki `Content-Type: application/vnd.android.package-archive` dan `Content-Length: 71658531` byte (71.658.531 byte). Dengan demikian aset APK live dan Catatan Rilis website sama-sama v1.0.3. Riwayat pemeriksaan sebelumnya: tag `v1.0.2.2` / `CharaAI.v1.02.apk` (70.698.145 byte), `v1.0.2.1` / `CharaAI.v1.02.apk` (70.698.049 byte), dan `v1.0.2` / `CharaAI.v1.0.2.apk` (71.658.531 byte) berakhir HTTP 200; URL historis `Chara-AI-v1.0.2-release.apk` berakhir HTTP 404. Tidak ada header Location atau URL presigned yang disimpan.
+- **Berkas website dalam scope:** `src/scripts/links.js`, `src/scripts/main.js`, `src/scripts/i18n.js`, `src/styles/input.css`, `index.html`, `terms.html`, `docs/DEPLOYMENT_CHECKLIST.md`, `docs/README.md`, serta dokumen phase ini (rename dari `PHASE 01-14 plan 1.md`).
+- **Validasi PHASE 15:** `npm run build` berhasil (exit code 0; Tailwind selesai dan Vite membangun empat halaman). Audit i18n menemukan 263 key ID dan 263 key EN yang simetris; 325 atribut terjemahan pada empat halaman terpetakan tanpa key hilang. Playwright, Puppeteer, dan browser executable tidak tersedia sehingga audit visual viewport tidak dijalankan. Pemeriksaan status Git tidak menunjukkan perubahan pada `public/app-ads.txt`, `public/.well-known/assetlinks.json`, package manifests, `.env.local`, atau `.vercel`; tidak ada APK ditambahkan.
+- **Catatan tersisa:** URL Play Store belum tersedia. Aset APK live v1.0.3 dan Catatan Rilis website v1.0.3 kini selaras. Riwayat tag/ukuran aset v1.0.2.2, v1.0.2.1, dan v1.0.2 serta URL lama `Chara-AI-v1.0.2-release.apk` (404) dipertahankan sebagai hasil pemeriksaan sebelumnya. Temuan `v1.0.2` di luar kartu hanya berupa riwayat pemeriksaan tautan APK pada phase ini dan riwayat PHASE 12. Kartu HTML kini memakai teks statis v1.0.3 dan salinan terjemahan ID/EN juga v1.0.3. `index.html` tidak memiliki properti JSON-LD `softwareVersion` dan tidak memuat teks `1.0.2`. `package-lock.json` juga memuat `1.0.2` pada versi/resolusi dependensi `read-cache` (baris 1785-1786), `util-deprecate` (2114-2115), dan rentang `util-deprecate` (1750); semuanya metadata dependensi, bukan versi aplikasi, dan tidak diubah.
