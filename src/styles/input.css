@@ -95,11 +95,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .economy-benefits li::marker { color: #D4AF37; }
   .pro-benefit-group { @apply flex w-full flex-col gap-2 border-t border-gold-border/15 pt-4; }
   .pro-benefit-group h4 { @apply font-label text-label-sm font-semibold text-gold-light sm:text-label-md; }
-  .playstyle-section { @apply flex flex-col gap-4 border-t border-gold-border/15 pt-6 sm:pt-8; }
-  .playstyle-grid { @apply grid grid-cols-1 gap-3 md:grid-cols-3 md:gap-4; }
-  .playstyle-card { @apply flex flex-col gap-2 rounded-xl border border-gold-border/20 bg-surface-container/70 p-4; }
-  .playstyle-card h4 { @apply font-headline text-sm font-semibold text-on-surface; }
-  .playstyle-card p { @apply font-body text-xs leading-relaxed text-on-surface-muted sm:text-sm; }
   .economy-note { @apply flex items-start gap-2 rounded-xl border border-gold-border/20 bg-surface-container/80 p-3 font-body text-[11.5px] leading-relaxed text-on-surface-muted; }
   .economy-note .material-symbols-outlined { @apply shrink-0 text-gold-mid; }
   .faq-item { @apply overflow-hidden rounded-xl border border-gold-border/25 bg-surface-container transition-colors duration-150 open:border-gold-border/40 sm:rounded-lg; }
@@ -225,7 +220,20 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .faq-grid { @apply grid grid-cols-1 gap-2 sm:gap-3 lg:grid-cols-2; }
   .mobile-download-bar { @apply fixed inset-x-0 bottom-0 z-50 translate-y-full border-t border-gold-border/25 bg-surface/95 px-4 pt-2.5 shadow-[0_-8px_30px_rgba(0,0,0,.35)] backdrop-blur-xl transition-transform duration-200 md:hidden; padding-bottom: calc(.625rem + env(safe-area-inset-bottom)); }
   .mobile-download-bar.is-visible { @apply translate-y-0; }
-  .mobile-download-bar .button-primary { @apply min-h-11 w-full; }
+  .mobile-download-bar .button-primary { @apply min-h-10 shrink-0 px-5; }
+  .sticky-app-info { @apply flex min-w-0 flex-col font-label leading-tight; }
+  .sticky-app-info strong { @apply truncate text-xs text-on-surface; }
+  .sticky-app-info span { @apply mt-0.5 text-[10px] text-on-surface-muted; }
+  .mobile-hero-links { @apply hidden; }
+  .mobile-play-status { @apply hidden; }
+  .desktop-play-status { @apply inline-flex; }
+  .api-guide-toggle { @apply hidden; }
+  .api-guide-details[hidden] { display: none; }
+  .install-dialog { @apply m-0 w-full max-w-none rounded-t-2xl border border-gold-border/30 bg-surface-container p-0 text-on-surface; position: fixed; inset: auto 0 0; max-height: min(80vh, 32rem); }
+  .install-dialog::backdrop { @apply bg-black/70 backdrop-blur-sm; }
+  .install-dialog-panel { @apply relative flex flex-col gap-4 p-5 pb-8; }
+  .install-dialog-panel ol { @apply ml-5 flex list-decimal flex-col gap-3 pr-3 font-body text-sm leading-relaxed text-on-surface-muted; }
+  .install-dialog-close { @apply absolute right-4 top-3 flex h-9 w-9 items-center justify-center rounded-full border border-gold-border/30 bg-surface-container-high text-xl text-gold-light; }
   .site-toast { @apply pointer-events-none fixed bottom-20 left-1/2 z-[60] -translate-x-1/2 rounded-full border border-gold-border/30 bg-surface-container-high px-4 py-2 font-body text-xs text-on-surface opacity-0 shadow-xl transition-opacity md:bottom-6; }
   .site-toast.is-visible { @apply opacity-100; }
 }
@@ -253,6 +261,29 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .character-showcase-grid.mobile-card-carousel > .showcase-card { @apply w-[min(78vw,20rem)] shrink-0 snap-start; }
   .hero-copy { @apply gap-3; }
   .hero-meta { @apply flex-col items-center; }
+  .hero-apkpure-download { display: none !important; }
+  .hero-meta .google-play-status { @apply hidden; }
+  .desktop-play-status { @apply hidden; }
+  .apk-install-note { @apply text-[11px]; }
+  .mobile-hero-links { @apply flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-label text-[11px] text-gold-light; }
+  .mobile-hero-links button, .mobile-hero-links a { @apply underline decoration-gold-border/40 underline-offset-2; }
+  .hero-help-row { @apply hidden; }
+  .mobile-play-status { @apply mt-1 inline-flex items-center gap-1.5 self-center rounded-full border border-gold-border/20 bg-surface-container/70 px-3 py-1 font-label text-[10px] text-on-surface-muted; }
+  .mobile-play-status svg { @apply h-3.5 w-3.5 fill-none stroke-gold-mid stroke-[1.6]; }
+  .feature-card { @apply min-h-[220px] justify-start gap-3; }
+  .feature-card-heading { @apply flex items-center gap-3; }
+  .feature-card-heading .feature-icon { @apply h-10 w-10 shrink-0 rounded-full text-base; }
+  .feature-card-heading .feature-title { @apply min-w-0 text-sm; }
+  .showcase-card-heading { @apply w-full flex-row items-center gap-3; }
+  .character-portrait { @apply h-14 w-14 shrink-0 rounded-full; aspect-ratio: auto; }
+  .character-portrait svg { @apply h-[58%] w-[58%]; }
+  .character-portrait > span { @apply bottom-0 right-0 px-1.5 text-[9px]; }
+  .api-guide-toggle { @apply inline-flex min-h-11 w-full items-center justify-center rounded-xl border border-gold-border/35 bg-surface-container px-4 text-center font-label text-xs text-gold-light; }
+  .api-guide-toggle[aria-expanded="true"] { @apply border-gold-border/60 bg-surface-container-high; }
+  .api-guide-details { @apply flex flex-col gap-3; }
+  .api-guide-card, .api-provider-card { @apply p-4; }
+  .mobile-download-bar { @apply flex items-center justify-between gap-3; }
+  .mobile-download-bar .button-primary { @apply min-w-[5.5rem]; }
   .hero-mockup-column { @apply mt-1; }
   .hero-screen-track { @apply justify-start gap-3; }
   .hero-phone-frame { @apply w-[min(74vw,18rem)]; }
@@ -261,6 +292,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 }
 
 @media (min-width: 769px) {
+  .api-guide-details { display: contents; }
+  .install-dialog { @apply left-1/2 top-1/2 bottom-auto w-[min(92vw,34rem)] -translate-x-1/2 -translate-y-1/2 rounded-2xl; }
+  .install-dialog-panel { @apply p-7; }
   .hero-screen-track { @apply gap-5; }
   .comparison-mobile-cards { display: none; }
 }

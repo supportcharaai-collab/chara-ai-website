@@ -25,3 +25,7 @@
 - Rebuild after any post-launch URL or contact edits.
 - Recheck `privacy.html`, `terms.html`, `about.html`, language switching, mobile navigation, and the real Google Play, APKPure, and GitHub Releases URLs on desktop and mobile.
 - Confirm `app-ads.txt` is served as plain text and matches the publisher snippet shown in the AdMob account.
+
+## Website implementation history
+
+- Refer to [PHASE 01-18 plan 1.md](<PHASE 01-18 plan 1.md>) for the consolidated website phase history, current mobile download behavior, and recorded validation.

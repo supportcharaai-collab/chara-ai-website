@@ -240,14 +240,52 @@ if (qrContainer && qrWrapper && APP_LINKS.githubReleasesApkUrl) {
 
 const heroSection = document.getElementById('hero');
 const mobileDownloadBar = document.querySelector('[data-mobile-download-bar]');
+const closingCta = document.querySelector('.closing-cta');
+const siteFooter = document.querySelector('.site-footer');
 if (heroSection && mobileDownloadBar && 'IntersectionObserver' in window) {
-  const downloadObserver = new IntersectionObserver(([entry]) => {
-    const isVisible = !entry.isIntersecting;
+  const visibility = new Map([[heroSection, true], [closingCta, true], [siteFooter, true]]);
+  visibility.delete(null);
+  const updateDownloadBar = () => {
+    const isVisible = [...visibility.values()].every((intersecting) => !intersecting);
     mobileDownloadBar.classList.toggle('is-visible', isVisible);
     mobileDownloadBar.setAttribute('aria-hidden', String(!isVisible));
     mobileDownloadBar.inert = !isVisible;
+  };
+  const downloadObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => visibility.set(entry.target, entry.isIntersecting));
+    updateDownloadBar();
   }, { threshold: 0.01 });
-  downloadObserver.observe(heroSection);
+  visibility.forEach((_, target) => downloadObserver.observe(target));
+}
+
+const installDialog = document.querySelector('[data-install-dialog]');
+document.querySelector('[data-install-dialog-open]')?.addEventListener('click', () => installDialog?.showModal());
+document.querySelector('[data-install-dialog-close]')?.addEventListener('click', () => installDialog?.close());
+installDialog?.addEventListener('click', (event) => {
+  if (event.target === installDialog) installDialog.close();
+});
+installDialog?.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    event.preventDefault();
+    installDialog.close();
+  }
+});
+
+const apiGuideToggle = document.querySelector('[data-api-guide-toggle]');
+const apiGuideDetails = document.querySelector('[data-api-guide-details]');
+if (apiGuideToggle && apiGuideDetails) {
+  const mobileApiGuide = window.matchMedia('(max-width: 768px)');
+  const syncApiGuide = () => {
+    apiGuideToggle.hidden = !mobileApiGuide.matches;
+    apiGuideDetails.hidden = mobileApiGuide.matches && apiGuideToggle.getAttribute('aria-expanded') !== 'true';
+  };
+  apiGuideToggle.addEventListener('click', () => {
+    const expanded = apiGuideToggle.getAttribute('aria-expanded') !== 'true';
+    apiGuideToggle.setAttribute('aria-expanded', String(expanded));
+    apiGuideDetails.hidden = !expanded;
+  });
+  mobileApiGuide.addEventListener('change', syncApiGuide);
+  syncApiGuide();
 }
 
 const chromeLink = document.querySelector('[data-open-chrome]');

@@ -112,14 +112,15 @@
               <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-lg text-on-surface-muted max-w-prose text-pretty" data-i18n="hero_subtitle">Bikin karakter sesukamu, mainin cerita bebas drama, atau curhat bareng Asisten AI. Gratis langsung dicoba. Nggak perlu ribet daftar API key.</p>
               <div class="hero-download-actions flex w-full max-w-xl flex-col items-stretch gap-2.5 sm:flex-row sm:gap-3 mt-1">
                 <a href="#" data-app-link="github" class="button-primary button-primary-large hero-primary-download"><svg class="download-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg><span data-i18n="cta_official_apk">Unduh APK Resmi &bull; v1.0.3</span></a>
-                <a href="#" data-app-link="apkpure" class="button-secondary button-primary-large"><svg class="download-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg><span data-i18n="cta_apkpure">Unduh di APKPure</span></a>
+                <a href="#" data-app-link="apkpure" class="button-secondary button-primary-large hero-apkpure-download"><svg class="download-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg><span data-i18n="cta_apkpure">Unduh di APKPure</span></a>
               </div>
               <div class="hero-meta flex flex-wrap items-center justify-center gap-x-3 gap-y-2 lg:justify-start">
-                <span class="google-play-status"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-i18n="google_play_coming">Segera di Google Play</span></span>
-                <p class="apk-install-note" data-i18n="apk_install_note">APK resmi ditandatangani developer &bull; 71.658.531 byte (68,3 MiB).</p>
+                <span class="google-play-status desktop-play-status"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-i18n="google_play_coming">Segera di Google Play</span></span>
+                <p class="apk-install-note" data-i18n="apk_install_note">68,3 MB &bull; Aman ditandatangani developer</p>
               </div>
+              <div class="mobile-hero-links" aria-label="Tautan unduhan dan bantuan"><a href="#" data-app-link="apkpure" data-i18n="cta_apkpure_short">APKPure</a><span aria-hidden="true">•</span><button type="button" data-install-dialog-open data-i18n="install_steps_link">Cara pasang</button><span aria-hidden="true">•</span><a class="chrome-open-link" href="#" data-open-chrome data-i18n="open_in_chrome_short">Buka di Chrome</a></div>
               <div class="hero-help-row flex flex-wrap justify-center gap-x-4 gap-y-2 lg:justify-start"><a class="chrome-open-link" href="#" data-open-chrome data-i18n="open_in_chrome">Gagal unduh? Buka di Chrome</a><button type="button" class="copy-link-button" data-copy-page data-i18n="copy_page_link">Salin tautan halaman</button></div>
-              <details class="apk-install-steps"><summary data-i18n="install_steps_title">Cara pasang APK aman</summary><ol><li data-i18n="install_step_1">Unduh APK dari tombol resmi di halaman ini.</li><li data-i18n="install_step_2">Buka file dan izinkan instalasi dari sumber ini bila Android memintanya.</li><li data-i18n="install_step_3">Selesaikan pemasangan, lalu matikan kembali izin sumber tidak dikenal.</li></ol></details>
+              <dialog class="install-dialog" data-install-dialog aria-labelledby="install-dialog-title"><div class="install-dialog-panel"><button type="button" class="install-dialog-close" data-install-dialog-close data-i18n-aria="install_dialog_close" aria-label="Tutup">×</button><h2 id="install-dialog-title" class="feature-title" data-i18n="install_steps_title">Cara pasang APK aman</h2><ol><li data-i18n="install_step_1">Unduh APK dari tombol resmi di halaman ini.</li><li data-i18n="install_step_2">Buka file dan izinkan instalasi dari sumber ini bila Android memintanya.</li><li data-i18n="install_step_3">Selesaikan pemasangan, lalu matikan kembali izin sumber tidak dikenal.</li></ol></div></dialog>
               <div class="desktop-qr hidden lg:flex" data-qr-code data-i18n-aria="qr_download_label" aria-label="Pindai untuk mengunduh APK resmi Chara AI v1.0.3"><span class="qr-copy" data-i18n="qr_heading">Pindai untuk memasang di HP</span><span class="qr-image" data-qr-image><span class="qr-placeholder" data-i18n="qr_loading">Menyiapkan QR unduhan</span></span></div>
             </div>
             <div class="hero-mockup-column lg:col-span-6 relative flex items-center justify-center px-0 sm:px-6">
@@ -127,7 +128,7 @@
               <div class="hero-phones relative z-10 w-full" data-hero-screens><div class="hero-screen-track" id="hero-screens" data-carousel>
                 <figure class="phone-frame hero-phone-frame"><div class="phone-status-overlay" aria-hidden="true"><span>9:41</span><span><svg viewBox="0 0 24 14"><path d="M2 12V9m5 3V6m5 6V3m5 9V1"/></svg><svg class="battery-icon" viewBox="0 0 24 14"><rect x="1" y="2" width="19" height="10" rx="2"/><path d="M22 5v4M4 5h12v4H4z"/></svg></span></div><img src="./assets/screen-beranda.webp" alt="Beranda Chara AI dengan daftar karakter" data-i18n-alt="hero_phone_home_alt" fetchpriority="high" decoding="async"></figure>
                 <figure class="phone-frame hero-phone-frame"><div class="phone-status-overlay" aria-hidden="true"><span>9:41</span><span><svg viewBox="0 0 24 14"><path d="M2 12V9m5 3V6m5 6V3m5 9V1"/></svg><svg class="battery-icon" viewBox="0 0 24 14"><rect x="1" y="2" width="19" height="10" rx="2"/><path d="M22 5v4M4 5h12v4H4z"/></svg></span></div><img src="./assets/screen-obrolan.webp" alt="Ruang obrolan Chara AI dengan konteks persona terisolasi" data-i18n-alt="hero_phone_chat_alt" loading="lazy" decoding="async"></figure>
-              </div><div class="carousel-dots hero-screen-dots" data-carousel-dots="hero-screens" role="group" aria-label="Layar mockup" data-i18n-aria="hero_screens_label"><button type="button" class="carousel-dot is-active" data-slide="0" aria-label="Layar 1 dari 2" aria-current="true"></button><button type="button" class="carousel-dot" data-slide="1" aria-label="Layar 2 dari 2"></button></div></div>
+              </div><div class="carousel-dots hero-screen-dots" data-carousel-dots="hero-screens" role="group" aria-label="Layar mockup" data-i18n-aria="hero_screens_label"><button type="button" class="carousel-dot is-active" data-slide="0" aria-label="Layar 1 dari 2" aria-current="true"></button><button type="button" class="carousel-dot" data-slide="1" aria-label="Layar 2 dari 2"></button></div><span class="google-play-status mobile-play-status"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-i18n="google_play_coming">Segera di Google Play</span></span></div>
             </div>
           </div>
         </section>
@@ -141,38 +142,38 @@
             </div>
             <div id="feature-carousel" class="mobile-card-carousel md:grid md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch" data-carousel>
               <article class="feature-card">
-                <div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">theater_comedy</span></div>
-                <h3 class="feature-title" data-i18n="feature_roleplay_title">Karakter &amp; Roleplay</h3>
+                <div class="feature-card-heading"><div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">theater_comedy</span></div>
+                <h3 class="feature-title" data-i18n="feature_roleplay_title">Karakter &amp; Roleplay</h3></div>
                 <p class="feature-copy" data-i18n="feature_roleplay_desc">Buat karakter dengan nama, foto, pesan pembuka, ingatan, dan aturan bicara. Buat Persona agar AI memahami peranmu di setiap obrolan.</p>
               </article>
               <article class="feature-card">
-                <div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">auto_awesome</span></div>
-                <h3 class="feature-title" data-i18n="feature_assistant_title">Asisten AI</h3>
+                <div class="feature-card-heading"><div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">auto_awesome</span></div>
+                <h3 class="feature-title" data-i18n="feature_assistant_title">Asisten AI</h3></div>
                 <p class="feature-copy" data-i18n="feature_assistant_desc">Minta bantuan untuk curhat, mencari ide karakter, dan menyusun Persona dengan layanan AI pilihanmu.</p>
               </article>
               <article class="feature-card">
-                <div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">groups</span></div>
-                <h3 class="feature-title" data-i18n="feature_creators_title">Profil Kreator &amp; Komunitas</h3>
+                <div class="feature-card-heading"><div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">groups</span></div>
+                <h3 class="feature-title" data-i18n="feature_creators_title">Profil Kreator &amp; Komunitas</h3></div>
                 <p class="feature-copy" data-i18n="feature_creators_desc">Buat profil kreator, ikuti kreator lain, dan bagikan tautan profilmu untuk memperkenalkan karakter publik.</p>
               </article>
               <article class="feature-card">
-                <div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">neurology</span></div>
-                <h3 class="feature-title" data-i18n="feature_memory_title">Ingatan Otomatis yang Bisa Kamu Atur</h3>
+                <div class="feature-card-heading"><div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">neurology</span></div>
+                <h3 class="feature-title" data-i18n="feature_memory_title">Ingatan Otomatis yang Bisa Kamu Atur</h3></div>
                 <p class="feature-copy" data-i18n="feature_memory_desc">Memori otomatis mencatat konteks dan detail percakapan secara terpisah untuk setiap kombinasi karakter dan Persona.</p>
               </article>
               <article class="feature-card">
-                <div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">tune</span></div>
-                <h3 class="feature-title" data-i18n="feature_provider_title">Pilih Layanan AI yang Kamu Suka</h3>
+                <div class="feature-card-heading"><div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">tune</span></div>
+                <h3 class="feature-title" data-i18n="feature_provider_title">Pilih Layanan AI yang Kamu Suka</h3></div>
                 <p class="feature-copy" data-i18n="feature_provider_desc">Pilih AI bawaan atau hubungkan kunci pribadi dari Gemini, Groq, OpenRouter, OpenAI, Claude, DeepSeek, dan penyedia lain yang tersedia. Batas dan biaya mengikuti penyedia yang dipilih.</p>
               </article>
               <article class="feature-card">
-                <div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">phonelink_lock</span></div>
-                <h3 class="feature-title" data-i18n="feature_privacy_title">Data pribadi di ponselmu</h3>
+                <div class="feature-card-heading"><div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">phonelink_lock</span></div>
+                <h3 class="feature-title" data-i18n="feature_privacy_title">Data pribadi di ponselmu</h3></div>
                 <p class="feature-copy" data-i18n="feature_privacy_desc">Karakter pribadi, obrolan, Persona, dan kunci API pribadi tersimpan di ponsel. Karakter publik yang kamu bagikan dapat dilihat melalui layanan Chara AI.</p>
               </article>
               <article class="feature-card">
-                <div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">dark_mode</span></div>
-                <h3 class="feature-title" data-i18n="feature_design_title">Pilih Tampilan, Gunakan Dua Bahasa</h3>
+                <div class="feature-card-heading"><div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">dark_mode</span></div>
+                <h3 class="feature-title" data-i18n="feature_design_title">Pilih Tampilan, Gunakan Dua Bahasa</h3></div>
                 <p class="feature-copy" data-i18n="feature_design_desc">Pilih tampilan Gelap, AMOLED, atau Terang sesuai kenyamananmu. Chara AI tersedia dalam Bahasa Indonesia dan English.</p>
               </article>
             </div>
@@ -306,14 +307,7 @@
                 </div>
               </article>
             </div>
-            <div class="playstyle-section">
-              <h3 class="feature-title" data-i18n="playstyle_heading">Cocok Buat Gaya Main Seperti Apa?</h3>
-              <div class="playstyle-grid">
-                <article class="playstyle-card"><h4 data-i18n="playstyle_casual_title">Main Santai via Iklan Gratis</h4><p data-i18n="playstyle_casual_desc">Pakai bonus starter, lalu kumpulkan Koin tambahan dari video iklan saat ingin lanjut.</p></article>
-                <article class="playstyle-card"><h4 data-i18n="playstyle_long_title">Sesi Cerita Panjang via Paket Pro</h4><p data-i18n="playstyle_long_desc">Pilih Pro untuk chat tanpa batas tanpa potongan Koin dan nikmati bonus check-in harian.</p></article>
-                <article class="playstyle-card"><h4 data-i18n="playstyle_byok_title">Pengguna Kuota API Mandiri via BYOK</h4><p data-i18n="playstyle_byok_desc">Gunakan model dan kuota penyedia pilihan sendiri; biaya penyedia terpisah, sementara Koin berlaku untuk akun non-Pro.</p></article>
-              </div>
-            </div>
+
 
           </div>
         </section>
@@ -325,6 +319,8 @@
               <h2 class="section-heading" data-i18n="api_guide_heading">Cara menghubungkan layanan AI pilihanmu</h2>
               <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-lg text-on-surface-muted" data-i18n="api_guide_intro">AI bawaan Chara AI langsung siap dipakai tanpa mendaftar API key. Jika ingin memakai layanan sendiri, kunci API adalah kode pribadi yang perlu dijaga kerahasiaannya.</p>
             </div>
+            <button type="button" class="api-guide-toggle" data-api-guide-toggle aria-controls="api-guide-details" aria-expanded="false" data-i18n="api_guide_toggle">Lihat panduan API Key (Google AI Studio / Groq)</button>
+            <div id="api-guide-details" class="api-guide-details" data-api-guide-details>
             <ol class="api-guide-grid">
               <li class="api-guide-card">
                 <span class="api-guide-number" aria-hidden="true">1</span>
@@ -363,6 +359,7 @@
               </article>
             </div>
             <p class="economy-note"><span class="material-symbols-outlined" aria-hidden="true">info</span><span data-i18n="api_key_notice">Kuota gratis, ketersediaan model, dan aturan penyedia dapat berubah. Kunci API tersimpan di ponsel; penyedia dapat mengenakan biaya sendiri. Jangan bagikan kunci Anda.</span></p>
+            </div>
           </div>
         </section>
 
@@ -435,7 +432,7 @@
         </section>
       </main>
 
-      <div class="mobile-download-bar" data-mobile-download-bar aria-hidden="true" inert><a href="#" data-app-link="github" class="button-primary" data-i18n="sticky_download">Unduh APK v1.0.3</a></div>
+      <div class="mobile-download-bar" data-mobile-download-bar aria-hidden="true" inert><div class="sticky-app-info"><strong data-i18n="sticky_title">Chara AI v1.0.3</strong><span data-i18n="sticky_size">68,3 MB</span></div><a href="#" data-app-link="github" class="button-primary" data-i18n="sticky_download">Unduh</a></div>
       <div class="site-toast" data-site-toast role="status" aria-live="polite"></div>
 
       <footer class="site-footer border-t border-gold-border/20 bg-surface-container/50">
@@ -455,7 +452,6 @@
               <a href="#character-showcase" class="footer-link" data-i18n="nav_characters">Karakter</a>
               <a href="#coins-pro" class="footer-link" data-i18n="nav_coins">Koin &amp; Pro</a>
               <a href="#faq" class="footer-link" data-i18n="nav_faq">FAQ</a>
-              <a href="./about.html" class="footer-link" data-i18n="nav_about">Tentang</a>
             </div>
             <div class="footer-column">
               <h2 class="footer-heading" data-i18n="footer_legal">Informasi</h2>

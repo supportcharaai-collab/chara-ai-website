@@ -35,6 +35,7 @@ Catatan sumber lama merujuk indeks arsip yang tidak termasuk dokumen website yan
 | PHASE 15 | Done | Google Play, badge APK GitHub Releases, dan catatan rilis v1.0.3 |
 | PHASE 16 | Done | Akurasi akses Guest/Google, starter Koin, tema, dan layout responsif |
 | PHASE 17 | Done | Hierarki unduhan, WebP, QR lokal, dan penyempurnaan mobile/desktop |
+| PHASE 18 | Done | Pemadatan mobile, sticky download, panduan instalasi/API, dan penghapusan konten duplikat |
 
 ## Ringkasan per phase
 
@@ -158,3 +159,13 @@ Catatan sumber lama merujuk indeks arsip yang tidak termasuk dokumen website yan
 - **Ketersediaan Android:** CTA APK dan QR menggunakan properti `githubReleasesApkUrl` aktif v1.0.3 dari `src/scripts/links.js`; APKPure memakai `apkpureUrl` aktif. `googlePlayUrl` tetap kosong dan hanya status Coming Soon ditampilkan. Tidak ada URL unduhan yang di-hardcode di HTML.
 - **Konsolidasi:** file aktif sebelumnya `PHASE 01-16 plan 1.md` dipertahankan seluruh riwayatnya dan di-rename menjadi `PHASE 01-17 plan 1.md`; `docs/README.md` diperbarui ke nama baru.
 
+
+
+### PHASE 18 - Mobile-first download and content refinement
+
+- **Hero mobile:** the official v1.0.3 APK remains the primary gold CTA. APKPure, installation steps, and Open in Chrome now share one compact inline row. File information is shortened to 68.3 MB and developer-signing copy. Google Play availability moved beneath the phone mockup on mobile; the desktop status and QR presentation remain in place. Installation guidance opens in an accessible dialog with close button, backdrop, and Escape support.
+- **Sticky download:** added Chara AI v1.0.3 and 68.3 MB beside a compact download pill. The bar appears after leaving the hero and hides while the closing CTA or footer intersects, with safe-area padding retained.
+- **Mobile content:** feature cards align icon and title horizontally; character cards use compact circular avatars in the swipe carousel. Removed the duplicate play-style cards. The API guide now starts folded on mobile and expands through a labelled toggle; desktop content remains expanded. Removed the repeated About link from the Explore footer column while retaining the informational About link.
+- **Translations and implementation:** updated Indonesian and English copy and removed translation keys for the deleted play-style section. `src/scripts/links.js`, protected association/ad files, and public image assets were not edited.
+- **Validation:** build and output integrity checks are recorded below after this phase implementation. Browser viewport checks were not available in this environment.
+- **Consolidation:** preserved the full PHASE 01-17 history while renaming this active plan to `PHASE 01-18 plan 1.md`; updated the documentation index and release checklist references.
