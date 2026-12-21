@@ -2,6 +2,7 @@ import '../styles/generated.css';
 import '../styles/fonts.css';
 import { APP_LINKS } from './links.js';
 import { applyLanguage, STORAGE_KEY, translations } from './i18n.js';
+import QRCode from 'qrcode';
 
 const languageButtons = document.querySelectorAll('#lang-id, #lang-en');
 const menuButton = document.getElementById('menu-toggle');
@@ -30,6 +31,7 @@ function readSavedLanguage() {
 function changeLanguage(language) {
   const lang = applyLanguage(language);
   updateCarouselIndicatorLabels(lang);
+  document.querySelector('[data-qr-code]')?.setAttribute('aria-label', translations[lang].qr_download_label);
   updatePersonaPreviews();
   updateAppLinks(lang);
   try {
@@ -46,7 +48,13 @@ function updatePersonaPreviews() {
   document.querySelectorAll('[data-persona-response]').forEach((response) => {
     const key = `persona_${personaPicker.value}_${response.dataset.personaResponse}`;
     const translatedResponse = translations[language][key];
-    if (translatedResponse) response.textContent = translatedResponse;
+    if (translatedResponse) {
+      response.classList.add('is-updating');
+      window.setTimeout(() => {
+        response.textContent = translatedResponse;
+        requestAnimationFrame(() => response.classList.remove('is-updating'));
+      }, 100);
+    }
   });
 }
 
@@ -211,3 +219,72 @@ if ('IntersectionObserver' in window && sectionLinks.length) {
 }
 
 changeLanguage(readSavedLanguage());
+
+const qrContainer = document.querySelector('[data-qr-image]');
+const qrWrapper = document.querySelector('[data-qr-code]');
+if (qrContainer && qrWrapper && APP_LINKS.githubReleasesApkUrl) {
+  const lang = document.documentElement.lang === 'en' ? 'en' : 'id';
+  qrWrapper.setAttribute('aria-label', translations[lang].qr_download_label);
+  QRCode.toString(APP_LINKS.githubReleasesApkUrl, {
+    type: 'svg',
+    width: 120,
+    margin: 1,
+    color: { dark: '#17151b', light: '#ffffff' },
+  }).then((svg) => {
+    qrContainer.innerHTML = svg;
+    qrWrapper.setAttribute('aria-label', translations[document.documentElement.lang === 'en' ? 'en' : 'id'].qr_download_label);
+  }).catch(() => {
+    qrContainer.textContent = translations[document.documentElement.lang === 'en' ? 'en' : 'id'].qr_unavailable;
+  });
+}
+
+const heroSection = document.getElementById('hero');
+const mobileDownloadBar = document.querySelector('[data-mobile-download-bar]');
+if (heroSection && mobileDownloadBar && 'IntersectionObserver' in window) {
+  const downloadObserver = new IntersectionObserver(([entry]) => {
+    const isVisible = !entry.isIntersecting;
+    mobileDownloadBar.classList.toggle('is-visible', isVisible);
+    mobileDownloadBar.setAttribute('aria-hidden', String(!isVisible));
+    mobileDownloadBar.inert = !isVisible;
+  }, { threshold: 0.01 });
+  downloadObserver.observe(heroSection);
+}
+
+const chromeLink = document.querySelector('[data-open-chrome]');
+if (chromeLink) {
+  const scheme = window.location.protocol === 'https:' ? 'https' : 'http';
+  chromeLink.href = `intent://${window.location.host}${window.location.pathname}${window.location.search}${window.location.hash}#Intent;scheme=${scheme};package=com.android.chrome;end`;
+}
+
+const siteToast = document.querySelector('[data-site-toast]');
+let toastTimeout;
+function showToast(message) {
+  if (!siteToast) return;
+  siteToast.textContent = message;
+  siteToast.classList.add('is-visible');
+  window.clearTimeout(toastTimeout);
+  toastTimeout = window.setTimeout(() => siteToast.classList.remove('is-visible'), 2600);
+}
+
+document.querySelector('[data-copy-page]')?.addEventListener('click', async () => {
+  const lang = document.documentElement.lang === 'en' ? 'en' : 'id';
+  try {
+    if (navigator.clipboard?.writeText) {
+      await navigator.clipboard.writeText(window.location.href);
+    } else {
+      const input = document.createElement('textarea');
+      input.value = window.location.href;
+      input.setAttribute('readonly', '');
+      input.style.position = 'fixed';
+      input.style.opacity = '0';
+      document.body.append(input);
+      input.select();
+      const copied = document.execCommand('copy');
+      input.remove();
+      if (!copied) throw new Error('clipboard unavailable');
+    }
+    showToast(translations[lang].copy_success);
+  } catch {
+    showToast(translations[lang].copy_failed);
+  }
+});

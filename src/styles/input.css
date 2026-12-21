@@ -27,11 +27,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .mobile-nav-link { @apply rounded-md px-3 py-3 font-label text-label-md text-on-surface-muted transition-colors hover:bg-surface-container-high hover:text-gold-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-mid; }
   .trust-chip { @apply inline-flex items-center gap-1.5 rounded-full border border-gold-border/20 bg-surface-container/75 px-2.5 py-1 font-label text-[11px] text-on-surface-muted md:px-3 md:py-1.5 md:text-label-sm; }
   .trust-chip .material-symbols-outlined { @apply text-gold-mid; }
-  .release-note { @apply w-full max-w-xl rounded-xl border border-gold-border/35 bg-surface-container/90 px-4 py-3 text-left shadow-lg; }
-  .release-note-title { @apply mb-2 font-headline text-sm font-semibold text-gold-light sm:text-base; }
-  .release-note-list { @apply grid grid-cols-1 gap-1 font-body text-[11px] leading-relaxed text-on-surface-muted sm:grid-cols-2 sm:gap-3 sm:text-xs; }
-  .release-note-list li { @apply flex items-start gap-1.5; }
-  .release-note-list li::before { content: '•'; @apply text-gold-mid; }
   .brand-logo { @apply shrink-0 bg-surface-container object-cover; }
   .legal-wordmark { @apply inline-flex items-center gap-2; }
   .legal-footer-brand { @apply mb-5 inline-flex w-fit items-center gap-3 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-mid; }
@@ -186,4 +181,86 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
+
+@layer components {
+  .download-icon { @apply h-[18px] w-[18px] shrink-0 fill-none stroke-current stroke-2; }
+  .button-secondary { @apply border-gold-border/65 bg-surface-container-high text-on-surface hover:bg-surface-container; }
+  .hero-primary-download { @apply bg-gradient-to-r from-gold-light via-gold-mid to-gold-deep font-semibold; }
+  .google-play-status { @apply inline-flex items-center gap-1.5 rounded-full border border-gold-border/20 bg-surface-container/70 px-2.5 py-1 font-label text-[10px] text-on-surface-muted; }
+  .header-play-status { @apply px-2 text-[9px]; }
+  .google-play-status svg { @apply h-3.5 w-3.5 fill-none stroke-gold-mid stroke-[1.8]; }
+  .apk-install-note { @apply m-0 max-w-prose font-body text-[10px] leading-relaxed text-on-surface-muted; }
+  .hero-help-row { @apply font-body text-[10px] text-on-surface-muted; }
+  .chrome-open-link, .copy-link-button { @apply underline decoration-gold-border/50 underline-offset-2 hover:text-gold-light; }
+  .copy-link-button { @apply border-0 bg-transparent p-0; }
+  .apk-install-steps { @apply w-full max-w-xl rounded-lg border border-gold-border/20 bg-surface-container/70 px-3 py-2 font-body text-xs text-on-surface-muted; }
+  .apk-install-steps summary { @apply cursor-pointer font-label text-on-surface; }
+  .apk-install-steps ol { @apply ml-4 mt-2 list-decimal space-y-1; }
+  .desktop-qr { @apply items-center gap-3 rounded-xl border border-gold-border/25 bg-surface-container/90 p-3; }
+  .desktop-qr svg { @apply h-24 w-24 rounded bg-white p-1; }
+  .qr-copy { @apply max-w-24 font-label text-[10px] leading-relaxed text-on-surface-muted; }
+  .qr-image { @apply inline-flex h-24 w-24 shrink-0 items-center justify-center; }
+  .qr-placeholder { @apply flex h-24 w-24 items-center justify-center bg-surface-container-high p-2 text-center text-[10px] text-on-surface-muted; }
+  .hero-screen-track { @apply flex items-center justify-center gap-4 overflow-x-auto scroll-smooth snap-x snap-mandatory px-[calc((100%-min(72vw,17rem))/2)] pb-3; scrollbar-width: none; }
+  .hero-screen-track::-webkit-scrollbar, .character-showcase-grid::-webkit-scrollbar { display: none; }
+  .hero-phone-frame { @apply relative m-0 w-[min(72vw,17rem)] shrink-0 snap-center; }
+  .phone-status-overlay { @apply absolute left-1.5 right-1.5 top-1.5 z-10 flex h-7 items-center justify-between rounded-t-[1rem] bg-[#111114] px-3 font-label text-[9px] font-semibold text-white; }
+  .phone-status-overlay > span:last-child { @apply flex items-center gap-1; }
+  .phone-status-overlay svg { @apply h-3 w-4 fill-none stroke-white stroke-[1.8]; }
+  .phone-status-overlay .battery-icon { @apply w-5; }
+  .phone-status-overlay .battery-icon path:last-child { fill: #fff; stroke: none; }
+  .hero-screen-dots { @apply mt-1; }
+  .character-showcase-grid { @apply grid grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-5; }
+  .character-portrait { @apply relative flex aspect-square w-full items-center justify-center overflow-hidden rounded-xl border border-gold-border/35 bg-gradient-to-br from-surface-container-high via-[#17151b] to-[#2a2113] text-gold-light shadow-inner; }
+  .character-portrait svg { @apply h-[58%] w-[58%] fill-gold-mid/20 stroke-gold-mid/70 stroke-[1.2]; }
+  .character-portrait > span { @apply absolute bottom-2 right-2 rounded-md border border-gold-border/35 bg-surface/80 px-2 py-0.5 font-headline text-xs font-semibold; }
+  .character-portrait-a { @apply from-[#17212a] via-[#17151b] to-[#4b3514]; }
+  .character-portrait-m { @apply from-[#312138] via-[#17151b] to-[#4a291f]; }
+  .character-portrait-r { @apply from-[#252331] via-[#17151b] to-[#503719]; }
+  .showcase-card { @apply transition duration-200 hover:-translate-y-1 hover:border-gold-border/60 hover:shadow-[0_10px_36px_rgba(212,175,55,.12)]; }
+  .showcase-card-heading { @apply w-full flex-col items-stretch gap-3; }
+  .showcase-response { @apply transition-opacity duration-200; }
+  .showcase-response.is-updating { @apply opacity-0; }
+  .faq-grid { @apply grid grid-cols-1 gap-2 sm:gap-3 lg:grid-cols-2; }
+  .mobile-download-bar { @apply fixed inset-x-0 bottom-0 z-50 translate-y-full border-t border-gold-border/25 bg-surface/95 px-4 pt-2.5 shadow-[0_-8px_30px_rgba(0,0,0,.35)] backdrop-blur-xl transition-transform duration-200 md:hidden; padding-bottom: calc(.625rem + env(safe-area-inset-bottom)); }
+  .mobile-download-bar.is-visible { @apply translate-y-0; }
+  .mobile-download-bar .button-primary { @apply min-h-11 w-full; }
+  .site-toast { @apply pointer-events-none fixed bottom-20 left-1/2 z-[60] -translate-x-1/2 rounded-full border border-gold-border/30 bg-surface-container-high px-4 py-2 font-body text-xs text-on-surface opacity-0 shadow-xl transition-opacity md:bottom-6; }
+  .site-toast.is-visible { @apply opacity-100; }
+}
+
+@media (max-width: 1023px) {
+  .desktop-nav { @apply gap-2; }
+  .desktop-nav .nav-link { @apply text-[10px] tracking-tight; }
+  .nav-cta { @apply max-w-[9.5rem] whitespace-normal px-2.5 text-center text-[10px] leading-tight; }
+}
+
+@media (min-width: 1024px) {
+  .desktop-nav .nav-link { @apply text-[11px] tracking-tight; }
+  .hero-copy { @apply py-2; }
+  .hero-screen-track { @apply justify-center overflow-visible px-0; }
+  .hero-phone-frame { @apply w-[min(21vw,15.25rem)] snap-none; }
+  .hero-screen-dots { @apply hidden; }
+  .hero-help-row, .apk-install-steps { @apply hidden; }
+  .hero-download-actions > a { @apply px-3 text-sm; }
+}
+
+@media (max-width: 768px) {
+  .comparison-table-wrap { display: none; }
+  .comparison-mobile-cards { @apply flex flex-col gap-3; }
+  .character-showcase-grid.mobile-card-carousel { @apply -mx-4 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-3; }
+  .character-showcase-grid.mobile-card-carousel > .showcase-card { @apply w-[min(78vw,20rem)] shrink-0 snap-start; }
+  .hero-copy { @apply gap-3; }
+  .hero-meta { @apply flex-col items-center; }
+  .hero-mockup-column { @apply mt-1; }
+  .hero-screen-track { @apply justify-start gap-3; }
+  .hero-phone-frame { @apply w-[min(74vw,18rem)]; }
+  .closing-download-actions { @apply max-w-xl; }
+  .site-footer { padding-bottom: calc(3.75rem + env(safe-area-inset-bottom)); }
+}
+
+@media (min-width: 769px) {
+  .hero-screen-track { @apply gap-5; }
+  .comparison-mobile-cards { display: none; }
 }

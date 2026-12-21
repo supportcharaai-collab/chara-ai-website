@@ -7,13 +7,13 @@
 - Confirm these files are reachable from the published site root:
   - `index.html`, `about.html`, `privacy.html`, `terms.html`
   - `app-ads.txt`, `robots.txt`, `site.webmanifest`
-  - `assets/` (including `logo-chara-ai.png`, `screen-beranda.jpg`, `screen-obrolan.jpg`, `screen-reward.jpg`, `og-card.png`, and any referenced assets)
+  - `assets/` (including the screenshot WebP files `screen-beranda.webp`, `screen-obrolan.webp`, and `screen-reward.webp`, plus `logo-chara-ai.png`, `og-card.png`, and any referenced assets)
 - Check the four pages and the files above over HTTPS. Confirm the browser console and network panel show no missing local assets.
 - Confirm `robots.txt` allows crawling and does not block `/app-ads.txt`.
 
 ## After the app is published on Google Play
 
-- Configure official download links in `src/scripts/links.js`: set `googlePlayUrl` to the official Chara AI Google Play Store listing and `githubReleasesApkUrl` to a published Chara AI APK asset. Keep a value empty until its destination is confirmed; unavailable buttons show a localized message. `apkpureUrl` holds the APKPure listing. These values are shared by the website download buttons, so no HTML edits are needed. Do not publish guessed URLs.
+- Keep download destinations in `src/scripts/links.js`. The website reads `githubReleasesApkUrl` for official APK buttons and the desktop QR, `apkpureUrl` for APKPure, and `googlePlayUrl` for the Play Store status. Keep Google Play empty until its destination is confirmed; do not publish guessed URLs. Verify the QR points to the active GitHub Releases APK after changing its URL.
 - Add the official support channel to `src/scripts/i18n.js` (`footer_support`, `legal_footer_support`, `privacy_s6_body`, and `terms_s6_body`) in both languages. Update the privacy and terms pages, then rebuild and republish. Do not use an address until it is confirmed as an official support channel.
 - In Google Play Console, open the app’s **App content** declarations and enter the public HTTPS URL for `privacy.html` in the Privacy policy field. Review and submit the Data Safety declaration so it matches the released app and every SDK actually included. Google requires the listing disclosure to match the app’s real data handling. [Play Console policy guidance](https://support.google.com/googleplay/android-developer/answer/9859455)
 - Add the real developer website to the Google Play store listing’s support/contact details. AdMob uses that listed website to locate the root-level `app-ads.txt` file. [AdMob `app-ads.txt` setup](https://support.google.com/admob/answer/9363762)
