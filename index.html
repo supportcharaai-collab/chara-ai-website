@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0B0B0D">
-    <meta name="description" content="Deskripsi Chara AI: masuk dengan akun Google, coba 20 balasan AI awal, buat karakter dan Persona, lalu pilih layanan AI. Informasi produk, privasi, dan kontak resmi." data-i18n-content="home_meta_description">
+    <meta name="description" content="Chara AI mendukung masuk dengan Google atau Guest, cerita karakter, Persona, AI bawaan, dan layanan AI pilihanmu." data-i18n-content="home_meta_description">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://chara-ai-website.vercel.app/">
     <meta property="og:site_name" content="Chara AI">
     <meta property="og:title" content="Chara AI" data-i18n-content="page_title">
-    <meta property="og:description" content="Deskripsi Chara AI: masuk dengan akun Google, coba 20 balasan AI awal, buat karakter dan Persona, lalu pilih layanan AI. Informasi produk, privasi, dan kontak resmi." data-i18n-content="home_meta_description">
+    <meta property="og:description" content="Chara AI mendukung masuk dengan Google atau Guest, cerita karakter, Persona, AI bawaan, dan layanan AI pilihanmu." data-i18n-content="home_meta_description">
     <meta property="og:image" content="./assets/og-card.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -17,7 +17,7 @@
     <meta property="og:locale" content="id_ID">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Chara AI" data-i18n-content="page_title">
-    <meta name="twitter:description" content="Deskripsi Chara AI: masuk dengan akun Google, coba 20 balasan AI awal, buat karakter dan Persona, lalu pilih layanan AI. Informasi produk, privasi, dan kontak resmi." data-i18n-content="home_meta_description">
+    <meta name="twitter:description" content="Chara AI mendukung masuk dengan Google atau Guest, cerita karakter, Persona, AI bawaan, dan layanan AI pilihanmu." data-i18n-content="home_meta_description">
     <meta name="twitter:image" content="./assets/og-card.png">
     <link rel="icon" type="image/png" href="./assets/logo-chara-ai.png">
     <link rel="apple-touch-icon" href="./assets/logo-chara-ai.png">
@@ -41,7 +41,7 @@
           "Memori otomatis per kombinasi karakter dan Persona",
           "Menggunakan Google Gemini, OpenRouter, dan penyedia AI lainnya",
           "Riwayat obrolan dan cadangan tersimpan di perangkat",
-          "Tampilan Mode Gelap dan Bahasa Indonesia atau English"
+          "Tampilan Gelap, AMOLED, dan Terang; Bahasa Indonesia dan English"
         ],
         "offers": [
           {
@@ -49,7 +49,7 @@
             "name": "Saldo awal Koin",
             "price": "0",
             "priceCurrency": "IDR",
-            "description": "20 balasan starter pertama gratis, lalu 1 Koin per balasan AI. Saran Pesan gratis dan iklan video memberi +10 Koin."
+            "description": "Google starts with 20 Coins and 20 Built-in AI starter quota; device-bound Guest starts with 10 Coins and 20 quota. Each successful non-Pro Built-in AI reply costs 1 Coin and uses 1 quota."
           },
           {
             "@type": "Offer",
@@ -71,7 +71,7 @@
             <span class="font-headline text-title-lg text-on-surface tracking-tight">Chara AI</span>
           </a>
 
-          <nav aria-label="Navigasi utama" data-i18n-aria="nav_primary" class="hidden md:flex items-center gap-6 lg:gap-gutter-xl">
+          <nav aria-label="Navigasi utama" data-i18n-aria="nav_primary" class="desktop-nav hidden md:flex items-center gap-6 lg:gap-gutter-xl">
             <a href="#features" class="nav-link" data-i18n="nav_features">Fitur</a>
             <a href="#api-guide" class="nav-link" data-i18n="nav_api_guide">Panduan API Key</a>
             <a href="#character-showcase" class="nav-link" data-i18n="nav_characters">Karakter</a>
@@ -85,7 +85,7 @@
               <button type="button" id="lang-id" class="language-button" aria-pressed="true" lang="id">ID</button>
               <button type="button" id="lang-en" class="language-button" aria-pressed="false" lang="en">EN</button>
             </div>
-            <a href="#" data-app-link="googleplay" data-link-unavailable="store_unavailable" class="hidden sm:inline-flex button-primary nav-cta" data-i18n="nav_download">Google Play Store</a>
+            <a href="#" data-app-link="googleplay" data-link-unavailable="store_unavailable" class="hidden sm:inline-flex button-primary nav-cta" data-i18n="nav_download">Segera di Google Play</a>
             <button type="button" id="menu-toggle" class="menu-toggle md:hidden" aria-controls="mobile-menu" aria-expanded="false" data-i18n-aria="menu_open">
               <span class="material-symbols-outlined" aria-hidden="true">menu</span>
               <span class="sr-only" data-i18n="menu_open">Buka menu</span>
@@ -99,7 +99,7 @@
           <a href="#coins-pro" class="mobile-nav-link" data-i18n="nav_coins">Koin &amp; Pro</a>
           <a href="#faq" class="mobile-nav-link" data-i18n="nav_faq">FAQ</a>
           <a href="./about.html" class="mobile-nav-link" data-i18n="nav_about">Tentang</a>
-          <a href="#" data-app-link="googleplay" data-link-unavailable="store_unavailable" class="button-primary mt-2" data-i18n="nav_download">Google Play Store</a>
+          <a href="#" data-app-link="googleplay" data-link-unavailable="store_unavailable" class="button-primary mt-2" data-i18n="nav_download">Segera di Google Play</a>
         </nav>
       </header>
 
@@ -113,7 +113,7 @@
               <div class="hero-download-actions flex flex-col sm:flex-row items-stretch sm:items-center gap-3 mt-2 lg:mt-0">
                 <a href="#" data-app-link="googleplay" data-link-unavailable="store_unavailable" class="button-primary button-primary-large">
                   <span class="material-symbols-outlined" aria-hidden="true">shop</span>
-                  <span data-i18n="cta_playstore">Google Play Store</span>
+                  <span data-i18n="cta_playstore">Segera di Google Play</span>
                 </a>
                 <a href="#" data-app-link="apkpure" class="button-secondary button-primary-large">
                   <span class="material-symbols-outlined" aria-hidden="true">shop</span>
@@ -324,7 +324,7 @@
             </div>
             <aside class="starter-banner">
               <span class="material-symbols-outlined" aria-hidden="true">redeem</span>
-              <div><h3 data-i18n="coins_starter_title">20 Balasan Starter Gratis</h3><p data-i18n="coins_starter_desc">Gunakan 20 balasan AI pertama tanpa biaya Koin sebelum memilih opsi lanjutan.</p></div>
+              <div><h3 data-i18n="coins_starter_title">20 Kuota AI Bawaan Starter</h3><p data-i18n="coins_starter_desc">Untuk pengguna non-Pro, setiap balasan AI bawaan yang berhasil memakai 1 Koin sekaligus mengurangi 1 dari 20 kuota starter. Saldo minimal 1 Koin diperlukan.</p></div>
             </aside>
             <div id="coins-carousel" class="pricing-grid">
               <article class="economy-card">
@@ -332,7 +332,7 @@
                 <p class="economy-label" data-i18n="coins_free_label">Tanpa langganan</p>
                 <h3 class="economy-title" data-i18n="coins_free_title">Mode Gratis Fleksibel</h3>
                 <ul class="economy-benefits">
-                  <li data-i18n="coins_free_reply">1 Koin per balasan AI setelah bonus starter habis.</li>
+                  <li data-i18n="coins_free_reply">Selama kuota starter tersedia, setiap balasan AI bawaan sukses memakai 1 Koin dan 1 kuota. Setelah 20 kuota habis, gunakan BYOK atau berlangganan Pro.</li>
                   <li data-i18n="coins_free_ad">Koin Gratis +10 Koin per video iklan yang selesai.</li>
                   <li data-i18n="coins_free_suggestions">Saran Pesan 0 Koin.</li>
                   <li data-i18n="coins_free_features">Lanjutkan Balasan dan Asisten GPT masing-masing memakai 1 Koin per pemakaian; BYOK juga tersedia menggunakan saldo Koin.</li>
@@ -395,7 +395,7 @@
               </details>
               <details class="faq-item">
                 <summary class="faq-summary" aria-expanded="false"><span data-i18n="faq_q6">Bagaimana aturan Koin dan Paket Pro?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
-                <div class="faq-answer"><p data-i18n="faq_a6">20 balasan starter pertama gratis, lalu balasan AI memakai 1 Koin. Saran Pesan gratis (0 Koin), menonton iklan memberi +10 Koin. Pro memberi chat karakter tanpa batas (0 Koin), Lanjutkan Balasan, Asisten GPT, BYOK tanpa potongan Koin, dan Check-In Harian +5 Koin per hari.</p></div>
+                <div class="faq-answer"><p data-i18n="faq_a6">Non-Pro memerlukan minimal 1 Koin; setiap balasan AI bawaan sukses memakai 1 Koin sekaligus 1 dari 20 kuota starter. Setelah itu, gunakan BYOK atau Pro.</p></div>
               </details>
               <details class="faq-item">
                 <summary class="faq-summary" aria-expanded="false"><span data-i18n="faq_q7">Bagaimana cara memindahkan data saat ganti HP?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
@@ -416,7 +416,7 @@
               <div class="hero-download-actions closing-download-actions flex flex-col items-stretch gap-3">
                 <a href="#" data-app-link="googleplay" data-link-unavailable="store_unavailable" class="button-primary button-primary-large closing-cta-button">
                   <span class="material-symbols-outlined" aria-hidden="true">shop</span>
-                  <span data-i18n="closing_cta_playstore">Google Play Store</span>
+                  <span data-i18n="closing_cta_playstore">Segera di Google Play</span>
                 </a>
                 <a href="#" data-app-link="apkpure" class="button-secondary button-primary-large closing-cta-button">
                   <span class="material-symbols-outlined" aria-hidden="true">shop</span>

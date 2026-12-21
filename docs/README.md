@@ -2,7 +2,7 @@
 
 ## Direct index
 
-- [PHASE 01-15 plan 1.md](<PHASE 01-15 plan 1.md>) - consolidated website phase history and implementation notes.
+- [PHASE 01-16 plan 1.md](<PHASE 01-16 plan 1.md>) - consolidated website phase history and implementation notes.
 - [DEPLOYMENT_CHECKLIST.md](DEPLOYMENT_CHECKLIST.md) - build, publication, and release checks.
 - [DESIGN_INVENTORY.md](DESIGN_INVENTORY.md) - source design and published asset inventory.
 

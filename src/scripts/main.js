@@ -178,12 +178,13 @@ function updateAppLinks(language = document.documentElement.lang === 'en' ? 'en'
     link.removeAttribute('rel');
     link.removeAttribute('download');
     link.setAttribute('aria-disabled', 'true');
-    link.onclick = (event) => event.preventDefault();
     const unavailableKey = link.dataset.linkUnavailable;
+    link.onclick = (event) => {
+      event.preventDefault();
+      if (unavailableKey) window.alert(translations[document.documentElement.lang === 'en' ? 'en' : 'id'][unavailableKey]);
+    };
     if (unavailableKey) {
       const label = translations[language][unavailableKey];
-      const text = link.matches('[data-i18n]') ? link : link.querySelector('[data-i18n]');
-      if (text && label) text.textContent = label;
       if (label) {
         const item = link.dataset.appLink === 'github' ? translations[language].android_apk : '';
         link.setAttribute('aria-label', item ? `${label}: ${item}` : label);
