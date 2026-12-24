@@ -1,6 +1,6 @@
 {
-  "name": "Chara AI",
-  "short_name": "Chara AI",
+  "name": "CharaAI",
+  "short_name": "CharaAI",
   "description": "Private, local-first AI character roleplay and chat assistant for Android.",
   "start_url": "./index.html",
   "scope": "./",
