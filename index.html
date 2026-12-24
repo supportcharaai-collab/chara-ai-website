@@ -39,8 +39,8 @@
           "Membuat karakter dan asisten AI sesuai keinginan",
           "Asisten AI untuk curhat, merancang karakter, dan membuat draf Persona",
           "Memori otomatis per kombinasi karakter dan Persona",
-          "Menggunakan Google Gemini, OpenRouter, dan penyedia AI lainnya",
-          "Riwayat obrolan dan cadangan tersimpan di perangkat",
+          "BYOK Chat dengan 10 provider dan AI Gambar dengan 6 opsi",
+          "Cadangan lokal v2 mencakup data cerita StoryState",
           "Tampilan Gelap, AMOLED, dan Terang; Bahasa Indonesia dan English"
         ],
         "offers": [
@@ -144,7 +144,7 @@
               <article class="feature-card">
                 <div class="feature-card-heading"><div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">theater_comedy</span></div>
                 <h3 class="feature-title" data-i18n="feature_roleplay_title">Karakter &amp; Roleplay</h3></div>
-                <p class="feature-copy" data-i18n="feature_roleplay_desc">Buat karakter dengan nama, foto, pesan pembuka, ingatan, dan aturan bicara. Buat Persona agar AI memahami peranmu di setiap obrolan.</p>
+                <p class="feature-copy" data-i18n="feature_roleplay_desc">Buat karakter dengan nama, foto, pesan pembuka, ingatan, dan aturan bicara. Persona memiliki empat kolom: Nama, Deskripsi &amp; Ciri Fisik, Latar Belakang, dan Informasi Tambahan.</p>
               </article>
               <article class="feature-card">
                 <div class="feature-card-heading"><div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">auto_awesome</span></div>
@@ -164,12 +164,12 @@
               <article class="feature-card">
                 <div class="feature-card-heading"><div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">tune</span></div>
                 <h3 class="feature-title" data-i18n="feature_provider_title">Pilih Layanan AI yang Kamu Suka</h3></div>
-                <p class="feature-copy" data-i18n="feature_provider_desc">Pilih AI bawaan atau hubungkan kunci pribadi dari Gemini, Groq, OpenRouter, OpenAI, Claude, DeepSeek, dan penyedia lain yang tersedia. Batas dan biaya mengikuti penyedia yang dipilih.</p>
+                <p class="feature-copy" data-i18n="feature_provider_desc">BYOK Chat: Gemini, OpenRouter, Groq, Cerebras, Mistral AI, DeepSeek, OpenAI, Anthropic (Claude), xAI (Grok), dan Custom OpenAI-compatible. BYOK Gambar: Cloudflare Workers AI, Together AI, Hugging Face, OpenAI Images, Stability AI, dan OpenAI-Compatible. Daftar model disinkronkan otomatis.</p>
               </article>
               <article class="feature-card">
                 <div class="feature-card-heading"><div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">phonelink_lock</span></div>
                 <h3 class="feature-title" data-i18n="feature_privacy_title">Data pribadi di ponselmu</h3></div>
-                <p class="feature-copy" data-i18n="feature_privacy_desc">Karakter pribadi, obrolan, Persona, dan kunci API pribadi tersimpan di ponsel. Karakter publik yang kamu bagikan dapat dilihat melalui layanan Chara AI.</p>
+                <p class="feature-copy" data-i18n="feature_privacy_desc">Karakter pribadi, obrolan, Persona, dan kunci API pribadi tersimpan di ponsel. Cadangan lokal v2 mencakup StoryState/memori Karakter-Persona, tetapi mengecualikan API key/kredensial, saldo Koin, dan status Pro.</p>
               </article>
               <article class="feature-card">
                 <div class="feature-card-heading"><div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">dark_mode</span></div>
@@ -287,7 +287,7 @@
                 <h3 class="economy-title" data-i18n="coins_free_title">Mode Gratis Fleksibel</h3>
                 <ul class="economy-benefits">
                   <li data-i18n="coins_free_reply">Gunakan AI bawaan, kumpulkan Koin dari iklan video, atau pilih Pro.</li>
-                  <li data-i18n="coins_free_ad">Koin Gratis +10 Koin per video iklan yang selesai.</li>
+                  <li data-i18n="coins_free_ad">Video Rewarded Start.io opsional memberi +10 Koin setelah ditonton sampai selesai.</li>
                   <li data-i18n="coins_free_suggestions">Saran Pesan 0 Koin.</li>
                   <li data-i18n="coins_free_features">Lanjutkan Balasan, Mode Asisten, dan BYOK tersedia.</li>
                 </ul>
@@ -397,11 +397,15 @@
               </details>
               <details class="faq-item">
                 <summary class="faq-summary" aria-expanded="false"><span data-i18n="faq_q7">Bagaimana cara memindahkan data saat ganti HP?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
-                <div class="faq-answer"><p data-i18n="faq_a7">Gunakan fitur Ekspor Cadangan untuk memindahkan data yang didukung. Kunci API pribadi, saldo Koin, dan status Pro tidak disertakan. Simpan berkas cadangan dengan aman.</p></div>
+                <div class="faq-answer"><p data-i18n="faq_a7">Cadangan lokal v2 mencakup data lokal, termasuk StoryState/latar cerita dan memori per pasangan Karakter-Persona. Cadangan tidak menyertakan API key/kredensial, saldo Koin, atau status Pro.</p></div>
               </details>
               <details class="faq-item">
                 <summary class="faq-summary" aria-expanded="false"><span data-i18n="faq_q8">Layanan AI apa saja yang bisa saya gunakan?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
-                <div class="faq-answer"><p data-i18n="faq_a8">Kamu dapat memilih AI bawaan atau layanan seperti Gemini, Groq, OpenRouter, OpenAI, Claude, DeepSeek, dan lainnya yang tersedia di aplikasi. Batas dan biaya layanan mengikuti penyedia pilihanmu.</p></div>
+                <div class="faq-answer"><p data-i18n="faq_a8">Provider Chat BYOK dan Gambar BYOK memiliki katalog penyedia yang tersedia di aplikasi. Daftar model disinkronkan otomatis.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-summary" aria-expanded="false"><span data-i18n="faq_q9">Bagaimana moderasi karakter publik dan preferensi konten privat?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
+                <div class="faq-answer"><p data-i18n="faq_a9">Karakter Publik dimoderasi; konten seksual eksplisit 18+ dan pornografi diblokir saat publikasi. Preferensi 18+ untuk obrolan Privat nonaktif secara default dan hanya untuk orang dewasa 18+; batas usia minimum aplikasi tetap 16 tahun. Konten tetap mengikuti kebijakan provider AI yang dipilih.</p></div>
               </details>
             </div>
           </div>
